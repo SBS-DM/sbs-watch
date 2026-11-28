@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:07:40Z",
+ "updated": "2026-11-28T14:13:58Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -8,15 +8,53 @@
  ],
  "videos": [
   {
+   "id": "0A8GP_CdQ9k",
+   "title": "T24 Microservices: What Changed in 2020?",
+   "channel": "The AI Banker: DigitallyPrateek",
+   "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
+   "published": "2026-11-28T00:00:03Z",
+   "lang": "en",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "thumbnail": "https://i.ytimg.com/vi/0A8GP_CdQ9k/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=0A8GP_CdQ9k",
+   "brands": [
+    "Temenos"
+   ],
+   "official": false,
+   "first_seen": "2026-11-28T14:13:58Z",
+   "stats_updated": "2026-11-28T14:13:58Z"
+  },
+  {
+   "id": "srzWBnaLUzk",
+   "title": "Solving the Slowest Part of Cross-Border Payments",
+   "channel": "FF News | Fintech Finance",
+   "channel_id": "UCmnK4JB0OVDiPf-x_mk6n8A",
+   "published": "2026-11-27T17:30:36Z",
+   "lang": "en",
+   "views": 142,
+   "likes": 1,
+   "comments": 0,
+   "thumbnail": "https://i.ytimg.com/vi/srzWBnaLUzk/mqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=srzWBnaLUzk",
+   "brands": [
+    "Finastra"
+   ],
+   "official": false,
+   "first_seen": "2026-11-28T14:13:58Z",
+   "stats_updated": "2026-11-28T14:13:58Z"
+  },
+  {
    "id": "3StsGzn9Wmc",
    "title": "Modernizing Payments Infrastructure",
    "channel": "Finastra",
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-11-27T07:28:59Z",
    "lang": "en",
-   "views": 11,
+   "views": 31,
    "likes": 0,
-   "comments": 0,
+   "comments": 1,
    "thumbnail": "https://i.ytimg.com/vi/3StsGzn9Wmc/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=3StsGzn9Wmc",
    "brands": [
@@ -24,7 +62,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "4gutR15JnIk",
@@ -33,8 +71,8 @@
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-11-27T06:52:44Z",
    "lang": "en",
-   "views": 16,
-   "likes": 0,
+   "views": 41,
+   "likes": 1,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/4gutR15JnIk/mqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=4gutR15JnIk",
@@ -43,7 +81,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "VC_18rI-i54",
@@ -52,7 +90,7 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-27T00:00:30Z",
    "lang": "en",
-   "views": 18,
+   "views": 32,
    "likes": 1,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/VC_18rI-i54/mqdefault.jpg",
@@ -62,7 +100,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "gB5ADOrONnw",
@@ -81,7 +119,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "eT7qlTHDJUE",
@@ -90,7 +128,7 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-25T15:00:34Z",
    "lang": "en",
-   "views": 33,
+   "views": 47,
    "likes": 3,
    "comments": 1,
    "thumbnail": "https://i.ytimg.com/vi/eT7qlTHDJUE/mqdefault.jpg",
@@ -100,7 +138,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "0-u1eBbugfQ",
@@ -109,7 +147,7 @@
    "channel_id": "UCcTSyPt5w0m36Ut0hThLv0A",
    "published": "2026-11-25T12:23:46Z",
    "lang": "en",
-   "views": 14,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/0-u1eBbugfQ/mqdefault.jpg",
@@ -119,7 +157,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "pTRfcpof8lA",
@@ -128,7 +166,7 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-11-25T09:36:38Z",
    "lang": "en",
-   "views": 36,
+   "views": 40,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/pTRfcpof8lA/mqdefault.jpg",
@@ -138,7 +176,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "3oxMaK9AdS8",
@@ -147,7 +185,7 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-11-24T15:47:31Z",
    "lang": "en",
-   "views": 48,
+   "views": 52,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/3oxMaK9AdS8/mqdefault.jpg",
@@ -157,7 +195,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-24T15:54:42Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "PTtvUqIco64",
@@ -176,7 +214,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-24T15:54:42Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "HUJzzjkwOAM",
@@ -195,7 +233,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-21T13:29:24Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "ZBt2eFAwBfA",
@@ -204,7 +242,7 @@
    "channel_id": "UCib609CYKD7kHPqeU7EU4rg",
    "published": "2026-11-20T10:17:09Z",
    "lang": "en",
-   "views": 75,
+   "views": 76,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/ZBt2eFAwBfA/mqdefault.jpg",
@@ -214,7 +252,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "k9RQmNfdCsY",
@@ -223,7 +261,7 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-20T00:00:09Z",
    "lang": "en",
-   "views": 134,
+   "views": 147,
    "likes": 1,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/k9RQmNfdCsY/mqdefault.jpg",
@@ -233,7 +271,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "YYfanZJyslk",
@@ -252,7 +290,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "pAeEhrh2UGs",
@@ -261,7 +299,7 @@
    "channel_id": "UC-SWmY7HswQ5hI9LiIHJd7Q",
    "published": "2026-11-19T13:52:43Z",
    "lang": "en",
-   "views": 34,
+   "views": 35,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/pAeEhrh2UGs/mqdefault.jpg",
@@ -271,7 +309,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "EPNQzoCkGpQ",
@@ -290,7 +328,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-19T14:28:07Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "gIGHlz56hEI",
@@ -299,7 +337,7 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-18T15:00:10Z",
    "lang": "en",
-   "views": 74,
+   "views": 80,
    "likes": 1,
    "comments": 2,
    "thumbnail": "https://i.ytimg.com/vi/gIGHlz56hEI/mqdefault.jpg",
@@ -309,7 +347,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "ZXog_FnIuMA",
@@ -328,7 +366,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-17T14:26:46Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "qav9y979kJI",
@@ -347,7 +385,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-16T13:41:20Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "odVgAY9Qygc",
@@ -366,7 +404,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-16T13:41:20Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "vrhCpmleJLk",
@@ -375,7 +413,7 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-11-04T09:27:02Z",
    "lang": "en",
-   "views": 51,
+   "views": 52,
    "likes": 2,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/vrhCpmleJLk/mqdefault.jpg",
@@ -385,7 +423,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "uJuUpBNOtOE",
@@ -394,7 +432,7 @@
    "channel_id": "UCAFCAWclkcEC0YY8No93Q4w",
    "published": "2026-11-04T08:54:36Z",
    "lang": "en",
-   "views": 24,
+   "views": 25,
    "likes": 1,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/uJuUpBNOtOE/mqdefault.jpg",
@@ -404,7 +442,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "9NG4iEJvCZY",
@@ -423,7 +461,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "0ConH-8EF5k",
@@ -442,7 +480,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "p7uvTF0ie0A",
@@ -461,7 +499,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "yv8hBOwnc2w",
@@ -480,7 +518,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "bSyfVVugP8A",
@@ -489,7 +527,7 @@
    "channel_id": "UCCYd4nVHNwv1snGb0x9JJZA",
    "published": "2026-10-29T03:50:14Z",
    "lang": "en",
-   "views": 59,
+   "views": 60,
    "likes": 0,
    "comments": 2,
    "thumbnail": "https://i.ytimg.com/vi/bSyfVVugP8A/mqdefault.jpg",
@@ -499,7 +537,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "SG8hgCStb5E",
@@ -518,7 +556,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "T9dme-lLRak",
@@ -537,7 +575,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "VdckIIeDRwI",
@@ -556,7 +594,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "2v6op5GFq14",
@@ -565,7 +603,7 @@
    "channel_id": "UCEHeXk3HQxUFPX54IlLG6Sw",
    "published": "2026-10-24T16:02:34Z",
    "lang": "en",
-   "views": 88,
+   "views": 91,
    "likes": 1,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/2v6op5GFq14/mqdefault.jpg",
@@ -575,7 +613,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "nNyXqQ0qH0s",
@@ -594,7 +632,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "NKFi_7v46As",
@@ -603,7 +641,7 @@
    "channel_id": "UCv8gUw-tx2-bEYUkWgXeT3A",
    "published": "2026-10-20T13:15:06Z",
    "lang": "en",
-   "views": 118,
+   "views": 119,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/NKFi_7v46As/mqdefault.jpg",
@@ -613,7 +651,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "Qzr8xjaOIRg",
@@ -632,7 +670,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "UK5_bjLlgj8",
@@ -651,7 +689,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "ymr9b56S-v4",
@@ -670,7 +708,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "YOeuH1nvBK0",
@@ -689,7 +727,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "L66LZLVBoXs",
@@ -698,7 +736,7 @@
    "channel_id": "UCdZU5ECbjGYRnQPnClO0BZw",
    "published": "2026-10-14T15:24:54Z",
    "lang": "en",
-   "views": 80,
+   "views": 82,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/L66LZLVBoXs/mqdefault.jpg",
@@ -708,7 +746,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "9t2-s0PgREo",
@@ -717,7 +755,7 @@
    "channel_id": "UCdZU5ECbjGYRnQPnClO0BZw",
    "published": "2026-10-14T14:55:24Z",
    "lang": "en",
-   "views": 102,
+   "views": 104,
    "likes": 0,
    "comments": 0,
    "thumbnail": "https://i.ytimg.com/vi/9t2-s0PgREo/mqdefault.jpg",
@@ -727,7 +765,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "utVOFcrbVjY",
@@ -746,7 +784,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "eo5XvxhqcAc",
@@ -765,7 +803,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "sDAoUaap7qs",
@@ -784,7 +822,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "-mDJz514Xh4",
@@ -803,7 +841,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "_OLISNmQZOA",
@@ -822,7 +860,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "MJEwPOYnxLE",
@@ -841,7 +879,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "juIaGtNC4rc",
@@ -860,7 +898,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "POS5q_NQ_uI",
@@ -879,7 +917,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   },
   {
    "id": "4leWUH19ZyM",
@@ -898,7 +936,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-11-27T15:07:40Z"
+   "stats_updated": "2026-11-28T14:13:58Z"
   }
  ]
 }

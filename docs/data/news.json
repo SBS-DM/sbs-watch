@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:07:35Z",
+ "updated": "2026-11-28T14:13:53Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -7,6 +7,20 @@
   "Finastra"
  ],
  "articles": [
+  {
+   "id": "CBMitgFBVV95cUxONm1FbDA0cjhJcEptNGM5NzBWQmhxeVByalRSekFNMGktUUVGUFUyeE9UZ1VmVlk3SGFObmgyVnRwLVVTbzktMl90WEY4bi0zQWZwWUVSTEQzTHU4RmJuVFF4N29YWkF6cHRQZS12V01hM1dVQUFVc1VfaFU1M29Sd1R1YlNrc0xvN3FNRDBlNUVUZG0yOGtKeWt2Uy1TZmtRUkpKY1JqTkhCWW5OTTZ4NlZSMF9XQQ",
+   "title": "BBVA Drives Its International Growth by Modernising Its Banking Platform With Finastra Universal Banking",
+   "source": "Financial IT",
+   "published": "2026-11-27T14:49:53Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm1FbDA0cjhJcEptNGM5NzBWQmhxeVByalRSekFNMGktUUVGUFUyeE9UZ1VmVlk3SGFObmgyVnRwLVVTbzktMl90WEY4bi0zQWZwWUVSTEQzTHU4RmJuVFF4N29YWkF6cHRQZS12V01hM1dVQUFVc1VfaFU1M29Sd1R1YlNrc0xvN3FNRDBlNUVUZG0yOGtKeWt2Uy1TZmtRUkpKY1JqTkhCWW5OTTZ4NlZSMF9XQQ?oc=5",
+   "brands": [
+    "Finastra"
+   ],
+   "first_seen": "2026-11-28T14:13:53Z",
+   "countries": [],
+   "regions": []
+  },
   {
    "id": "CBMi8AFBVV95cUxNd00xQlNlTmtCcWpiT0pITlJhUWNpV2ZsM3U4TlAtU29YbkFJUk1SZ0tzUU9SVE1hYVk0TDhtUXFzZEdiaXZub2c2WDREMmpINzIwcDBZZWpLZ0xWYzBXa2dYQUJEcmZPUlpFV1FRSU5ucTBjckZEM2ZMMGJYb3NUcFB0d3BacG40SHlYeFdNV1JEY2NaZWJqTU44NVFPZ3BqMWUxWTVOd2dKaGtuNUpoUWlkYVR2Zm4zRFFfMVAyeTJTYkxBbU4wRTZWRGxHV3VyMmFzUjN3cG5DQzlkTW5SZ3R1N2toNDdQVUtyaTlxZ1o",
    "title": "BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking",
@@ -529,20 +543,6 @@
    "regions": []
   },
   {
-   "id": "CBMiswFBVV95cUxQdXFxNFlDcWF6V3VKZF9lMkJMZFFtcmkxSVZCOGVLWWdTMmpDcDFGUjQ0UXpXV3JzYzZoZm56R0oxT2o0cUdaY21iVk5RYko3dnJHOUN1b2M4TVpONGE5bmh6VHdwRjdjU0dHekhKZThQRENYS184LTN5Rkl0WEN5dmhtMzNBNDl1ODF2Ujd0OXBjcDNLcjNraG5pdzFheTdGUnc4VjJZU1IzZHNqRDhTeU1jdw",
-   "title": "SBS and Deloitte Partner to Revolutionize Regulatory Reporting with BIRD-Native Solution",
-   "source": "FF News",
-   "published": "2026-11-19T15:04:48Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFxNFlDcWF6V3VKZF9lMkJMZFFtcmkxSVZCOGVLWWdTMmpDcDFGUjQ0UXpXV3JzYzZoZm56R0oxT2o0cUdaY21iVk5RYko3dnJHOUN1b2M4TVpONGE5bmh6VHdwRjdjU0dHekhKZThQRENYS184LTN5Rkl0WEN5dmhtMzNBNDl1ODF2Ujd0OXBjcDNLcjNraG5pdzFheTdGUnc4VjJZU1IzZHNqRDhTeU1jdw?oc=5",
-   "brands": [
-    "SBS"
-   ],
-   "first_seen": "2026-11-20T13:00:38Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMingFBVV95cUxOQjNIc0lmTXVLcFJwVmVVdUpUREtyUjZDZng2Qzg5cDZIeEtGMzBiN0FUd09VUkIwaVhFeWoxUnVFa1J1Rm90RWVINkVNcm9WZWx1Q1d1MmQtQ2VGcVBfWWJ6RW92SEhxdFdOTk0ydWVvYjhpbzRLa2p1WDFmbEdldWxOdVN3ZHFLck1xaWdhR0tKNnJnQmRZUnlfcS1ydw",
    "title": "Brazil’s Banco Daycoval Selects Temenos SaaS to Power Major US Expansion",
    "source": "FF News",
@@ -553,25 +553,6 @@
     "Temenos"
    ],
    "first_seen": "2026-11-20T13:00:38Z",
-   "countries": [
-    "United States",
-    "Latin America & Caribbean"
-   ],
-   "regions": [
-    "Americas"
-   ]
-  },
-  {
-   "id": "CBMihwFBVV95cUxQazlka0Jrano0eTA3UmYyVk5QeUlGdWRUMXpGbXJTekpwNHRBaUpFRzJqNWZzc3hwOENFMWJPTTlhanlQN2hLcDIwQWtjbnJCWmR2YThLNFBLbFpkU1VBaV8wYkN0U1d2RmpxU3ZXSUlVajc1dU53SWFWYjAwYnd3QzlJNks4TUk",
-   "title": "Brazil's Daycoval partners Temenos to accelerate US rollout",
-   "source": "FinTech Futures",
-   "published": "2026-11-19T13:17:25Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazlka0Jrano0eTA3UmYyVk5QeUlGdWRUMXpGbXJTekpwNHRBaUpFRzJqNWZzc3hwOENFMWJPTTlhanlQN2hLcDIwQWtjbnJCWmR2YThLNFBLbFpkU1VBaV8wYkN0U1d2RmpxU3ZXSUlVajc1dU53SWFWYjAwYnd3QzlJNks4TUk?oc=5",
-   "brands": [
-    "Temenos"
-   ],
-   "first_seen": "2026-11-19T14:28:00Z",
    "countries": [
     "United States",
     "Latin America & Caribbean"
@@ -595,10 +576,43 @@
    "regions": []
   },
   {
+   "id": "CBMiswFBVV95cUxQdXFxNFlDcWF6V3VKZF9lMkJMZFFtcmkxSVZCOGVLWWdTMmpDcDFGUjQ0UXpXV3JzYzZoZm56R0oxT2o0cUdaY21iVk5RYko3dnJHOUN1b2M4TVpONGE5bmh6VHdwRjdjU0dHekhKZThQRENYS184LTN5Rkl0WEN5dmhtMzNBNDl1ODF2Ujd0OXBjcDNLcjNraG5pdzFheTdGUnc4VjJZU1IzZHNqRDhTeU1jdw",
+   "title": "SBS and Deloitte Partner to Revolutionize Regulatory Reporting with BIRD-Native Solution",
+   "source": "FF News",
+   "published": "2026-11-19T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFxNFlDcWF6V3VKZF9lMkJMZFFtcmkxSVZCOGVLWWdTMmpDcDFGUjQ0UXpXV3JzYzZoZm56R0oxT2o0cUdaY21iVk5RYko3dnJHOUN1b2M4TVpONGE5bmh6VHdwRjdjU0dHekhKZThQRENYS184LTN5Rkl0WEN5dmhtMzNBNDl1ODF2Ujd0OXBjcDNLcjNraG5pdzFheTdGUnc4VjJZU1IzZHNqRDhTeU1jdw?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-20T13:00:38Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMihwFBVV95cUxQazlka0Jrano0eTA3UmYyVk5QeUlGdWRUMXpGbXJTekpwNHRBaUpFRzJqNWZzc3hwOENFMWJPTTlhanlQN2hLcDIwQWtjbnJCWmR2YThLNFBLbFpkU1VBaV8wYkN0U1d2RmpxU3ZXSUlVajc1dU53SWFWYjAwYnd3QzlJNks4TUk",
+   "title": "Brazil's Daycoval partners Temenos to accelerate US rollout",
+   "source": "FinTech Futures",
+   "published": "2026-11-19T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazlka0Jrano0eTA3UmYyVk5QeUlGdWRUMXpGbXJTekpwNHRBaUpFRzJqNWZzc3hwOENFMWJPTTlhanlQN2hLcDIwQWtjbnJCWmR2YThLNFBLbFpkU1VBaV8wYkN0U1d2RmpxU3ZXSUlVajc1dU53SWFWYjAwYnd3QzlJNks4TUk?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-11-19T14:28:00Z",
+   "countries": [
+    "United States",
+    "Latin America & Caribbean"
+   ],
+   "regions": [
+    "Americas"
+   ]
+  },
+  {
    "id": "CBMiqAFBVV95cUxOa05NcnRVVjViQXVyTThQdEVmVjJnMlo4UWp4LVRHMUxDNVdkTTZfTkN1MnIwRXd2Um1qcmg2Wmx5blc0VWZMbFJvbHRNbTBXS0pZUDlOY0JRWGZFaWJYd1NEdWtTTmMyaGF6dDF5c0xJalJoT1pycnB5OTNUbEMtVkZET0hIeTcwMGpzUEd5ZkxUdHFSWlp0S3pHbklFcFpqUkpkSzFwNWg",
    "title": "Schroders Wealth Management in digital update with Backbase",
    "source": "FinTech Futures",
-   "published": "2026-11-19T10:24:57Z",
+   "published": "2026-11-19T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa05NcnRVVjViQXVyTThQdEVmVjJnMlo4UWp4LVRHMUxDNVdkTTZfTkN1MnIwRXd2Um1qcmg2Wmx5blc0VWZMbFJvbHRNbTBXS0pZUDlOY0JRWGZFaWJYd1NEdWtTTmMyaGF6dDF5c0xJalJoT1pycnB5OTNUbEMtVkZET0hIeTcwMGpzUEd5ZkxUdHFSWlp0S3pHbklFcFpqUkpkSzFwNWg?oc=5",
    "brands": [
@@ -809,20 +823,6 @@
    "regions": []
   },
   {
-   "id": "CBMijwFBVV95cUxObFhRT3lWUGcxNDZuMXBkSElYT3BtSG50elFJOHdWZUxNMDd4aTJ2WWZ2Mlh6UUkwaDhWamFQNk94ci1lelpOZ0V3SmJ0VW4zeFNFTjVRQk9MWEZ1NnVmd2h5R2UyNWRHWUdSRXhxLWdqc2lzclB5Y2dwUjJYQnVEZUpzb21RUHR3eDdSSkRWYw",
-   "title": "Schroders Wealth taps Backbase for unified platform",
-   "source": "FinTech Global",
-   "published": "2026-11-18T14:50:21Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFhRT3lWUGcxNDZuMXBkSElYT3BtSG50elFJOHdWZUxNMDd4aTJ2WWZ2Mlh6UUkwaDhWamFQNk94ci1lelpOZ0V3SmJ0VW4zeFNFTjVRQk9MWEZ1NnVmd2h5R2UyNWRHWUdSRXhxLWdqc2lzclB5Y2dwUjJYQnVEZUpzb21RUHR3eDdSSkRWYw?oc=5",
-   "brands": [
-    "Backbase"
-   ],
-   "first_seen": "2026-11-19T14:28:00Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMikAFBVV95cUxPTk5hM2l3dzVJYTl6MF9WdFIzS3F3TnBrRW9CbHI4Rkw3clF0VDdudTVfbEQtaFBnQ3Y1elB5M1dUTWxJNmZQUXJCaGJrT293ekU2QW9nN05ObXhnY0l5UE9ibjFlVHR0aHE4Q0pNRnZRZE9FT0c4NmNnWTc2S1ItV2hENWdlREJGWUFrTHp1TlE",
    "title": "Schroders Wealth Management Selects Backbase for Digital Transformation",
    "source": "Fintech Singapore",
@@ -837,20 +837,6 @@
    "regions": []
   },
   {
-   "id": "CBMiswFBVV95cUxPT05hT0hFdlZySjhzaFRZMU1zQTVPWnFQRWxyMlJOLUxUdDQza3JHNzk2dVdvcWNWcnB1X2p5ZmhLbXVVc01HRmdJWmdPbE5lUTE2UFBZaXJDX0QxOUxhOHVYSm1XVEdTNHdzSFhrRm9JNl84Z1YyTlBwRzM4MF9BWURCdTgxRVdQWWNMNzJ3SVhqWXY3Mk1SZU1QNnJOQjhmeFFDNTNOMkRmdjlDMWVxWmFaUQ",
-   "title": "Finastra Says Banks Should Modernize Payments One Step at a Time",
-   "source": "PYMNTS.com",
-   "published": "2026-11-18T09:04:07Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT05hT0hFdlZySjhzaFRZMU1zQTVPWnFQRWxyMlJOLUxUdDQza3JHNzk2dVdvcWNWcnB1X2p5ZmhLbXVVc01HRmdJWmdPbE5lUTE2UFBZaXJDX0QxOUxhOHVYSm1XVEdTNHdzSFhrRm9JNl84Z1YyTlBwRzM4MF9BWURCdTgxRVdQWWNMNzJ3SVhqWXY3Mk1SZU1QNnJOQjhmeFFDNTNOMkRmdjlDMWVxWmFaUQ?oc=5",
-   "brands": [
-    "Finastra"
-   ],
-   "first_seen": "2026-11-18T14:00:23Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMinwFBVV95cUxNdWN5YTl1NWNSR3NzUGMtSVo0VUhCZGtPZWdXQ1dNeWE1TmRjZE9ySFdtcjM5cll0VnVRNlpxSjJqOGFyNmR3aHJFUzUyMl81cHM4SW5hZURDM2ZJWE5hVlZ4OTYtVGw3Tm54U3BVSHpSSUJwVVgwVlRqODFxaGMzcTVFZGNrVVc0eWowUV90elBmN3Z6dHlVNmd4Smt3ODg",
    "title": "Charity Bank selects Temenos SaaS to modernise core banking",
    "source": "IBS Intelligence",
@@ -859,6 +845,34 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWN5YTl1NWNSR3NzUGMtSVo0VUhCZGtPZWdXQ1dNeWE1TmRjZE9ySFdtcjM5cll0VnVRNlpxSjJqOGFyNmR3aHJFUzUyMl81cHM4SW5hZURDM2ZJWE5hVlZ4OTYtVGw3Tm54U3BVSHpSSUJwVVgwVlRqODFxaGMzcTVFZGNrVVc0eWowUV90elBmN3Z6dHlVNmd4Smt3ODg?oc=5",
    "brands": [
     "Temenos"
+   ],
+   "first_seen": "2026-11-18T14:00:23Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMijwFBVV95cUxObFhRT3lWUGcxNDZuMXBkSElYT3BtSG50elFJOHdWZUxNMDd4aTJ2WWZ2Mlh6UUkwaDhWamFQNk94ci1lelpOZ0V3SmJ0VW4zeFNFTjVRQk9MWEZ1NnVmd2h5R2UyNWRHWUdSRXhxLWdqc2lzclB5Y2dwUjJYQnVEZUpzb21RUHR3eDdSSkRWYw",
+   "title": "Schroders Wealth taps Backbase for unified platform",
+   "source": "FinTech Global",
+   "published": "2026-11-18T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObFhRT3lWUGcxNDZuMXBkSElYT3BtSG50elFJOHdWZUxNMDd4aTJ2WWZ2Mlh6UUkwaDhWamFQNk94ci1lelpOZ0V3SmJ0VW4zeFNFTjVRQk9MWEZ1NnVmd2h5R2UyNWRHWUdSRXhxLWdqc2lzclB5Y2dwUjJYQnVEZUpzb21RUHR3eDdSSkRWYw?oc=5",
+   "brands": [
+    "Backbase"
+   ],
+   "first_seen": "2026-11-19T14:28:00Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMiswFBVV95cUxPT05hT0hFdlZySjhzaFRZMU1zQTVPWnFQRWxyMlJOLUxUdDQza3JHNzk2dVdvcWNWcnB1X2p5ZmhLbXVVc01HRmdJWmdPbE5lUTE2UFBZaXJDX0QxOUxhOHVYSm1XVEdTNHdzSFhrRm9JNl84Z1YyTlBwRzM4MF9BWURCdTgxRVdQWWNMNzJ3SVhqWXY3Mk1SZU1QNnJOQjhmeFFDNTNOMkRmdjlDMWVxWmFaUQ",
+   "title": "Finastra Says Banks Should Modernize Payments One Step at a Time",
+   "source": "PYMNTS.com",
+   "published": "2026-11-18T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT05hT0hFdlZySjhzaFRZMU1zQTVPWnFQRWxyMlJOLUxUdDQza3JHNzk2dVdvcWNWcnB1X2p5ZmhLbXVVc01HRmdJWmdPbE5lUTE2UFBZaXJDX0QxOUxhOHVYSm1XVEdTNHdzSFhrRm9JNl84Z1YyTlBwRzM4MF9BWURCdTgxRVdQWWNMNzJ3SVhqWXY3Mk1SZU1QNnJOQjhmeFFDNTNOMkRmdjlDMWVxWmFaUQ?oc=5",
+   "brands": [
+    "Finastra"
    ],
    "first_seen": "2026-11-18T14:00:23Z",
    "countries": [],
@@ -1019,20 +1033,6 @@
    "regions": []
   },
   {
-   "id": "CBMinAFBVV95cUxQWF85c3BSZVNyOFNiS05lVldKM3Rtcm5CRWloQWFGWVpHSDJ4a3JsbG5pcl8tTDJHR2J6Ni1CeXlwbVltNU9JOXpLQUp5SGZlQ0ltdkxvaDlGNHQxdmxibXI4ZFdRNVFiZUp1S0UyaU92NFRTVG1BMko5V2RhYVFobHp5clI2TmViVW9WcWVaYUVtTFVhUjVjR0prV2k",
-   "title": "Charity Bank Selects Temenos SaaS to Modernize Core Banking and Payments",
-   "source": "FF News",
-   "published": "2026-11-17T09:12:12Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWF85c3BSZVNyOFNiS05lVldKM3Rtcm5CRWloQWFGWVpHSDJ4a3JsbG5pcl8tTDJHR2J6Ni1CeXlwbVltNU9JOXpLQUp5SGZlQ0ltdkxvaDlGNHQxdmxibXI4ZFdRNVFiZUp1S0UyaU92NFRTVG1BMko5V2RhYVFobHp5clI2TmViVW9WcWVaYUVtTFVhUjVjR0prV2k?oc=5",
-   "brands": [
-    "Temenos"
-   ],
-   "first_seen": "2026-11-17T14:26:41Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMixgFBVV95cUxNQjkwXzhRbGc0aFRJLUpzUmJKejVCUmV6MkpPcFhHaWFWblJCS1JXZW1HZVUxcjhKUk9qYWFmMW1GQWE1MmdZLWxUR3VuUVBvOUZWQTZJOVRQTlV6WU9INGJ6YzNSdW5XTGZOS2xiSzU5ZUJURUQ4bTIwVVFucjlESjdJODVMaklPekZpXzBrbmtpSll4ZmtZeWN3ZU13Z0NuYnBBMU5tSjNYMDNmbFNDQ1JISFBsVjRIV2M4WjUwd29NSzJUcXc",
    "title": "Temenos Wins Charity Bank Deal to Modernize Core Banking, Payments Platform",
    "source": "www.marketscreener.com",
@@ -1113,6 +1113,20 @@
     "Temenos"
    ],
    "first_seen": "2026-11-20T14:02:28Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMinAFBVV95cUxQWF85c3BSZVNyOFNiS05lVldKM3Rtcm5CRWloQWFGWVpHSDJ4a3JsbG5pcl8tTDJHR2J6Ni1CeXlwbVltNU9JOXpLQUp5SGZlQ0ltdkxvaDlGNHQxdmxibXI4ZFdRNVFiZUp1S0UyaU92NFRTVG1BMko5V2RhYVFobHp5clI2TmViVW9WcWVaYUVtTFVhUjVjR0prV2k",
+   "title": "Charity Bank Selects Temenos SaaS to Modernize Core Banking and Payments",
+   "source": "FF News",
+   "published": "2026-11-17T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWF85c3BSZVNyOFNiS05lVldKM3Rtcm5CRWloQWFGWVpHSDJ4a3JsbG5pcl8tTDJHR2J6Ni1CeXlwbVltNU9JOXpLQUp5SGZlQ0ltdkxvaDlGNHQxdmxibXI4ZFdRNVFiZUp1S0UyaU92NFRTVG1BMko5V2RhYVFobHp5clI2TmViVW9WcWVaYUVtTFVhUjVjR0prV2k?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-11-17T14:26:41Z",
    "countries": [],
    "regions": []
   },
@@ -1313,20 +1327,6 @@
    "regions": []
   },
   {
-   "id": "CBMifkFVX3lxTFBWTDE3LWRDRndoMklaMDlqVEktSnBtWlowMFdYc1ZxZzdwT0hZemVZd0FvREhZS3FHQ3dCdlNhaVE3a2JsVFJxZ3VjaExxbEdjQTJXRDViamtlTkNvUlhHdmNPYUp4dVBqcHRKOTBQcmNWUzhOVElrT2lOSTVVQQ",
-   "title": "Backbase Wins Gold in the 2026 Datos Insights Impact Awards in Commercial Banking & Payments for AI and Automation",
-   "source": "AOL.com",
-   "published": "2026-11-12T15:03:01Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWTDE3LWRDRndoMklaMDlqVEktSnBtWlowMFdYc1ZxZzdwT0hZemVZd0FvREhZS3FHQ3dCdlNhaVE3a2JsVFJxZ3VjaExxbEdjQTJXRDViamtlTkNvUlhHdmNPYUp4dVBqcHRKOTBQcmNWUzhOVElrT2lOSTVVQQ?oc=5",
-   "brands": [
-    "Backbase"
-   ],
-   "first_seen": "2026-11-21T13:29:18Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMi_gFBVV95cUxQaDkxcG1sSVFCR1JHdF9kLUh2TURnZi1XMWVyX0JWRW45MVJocVVKdC1PVnRoT2J5Sm5pV2laa0RRQl9tV1NyMThadmdpWXBrS1hMbll4TGpBN2NFYThjcURTZXlNTlBsUy1yMERaNDVjZVB5T1hiTEd4RXhCTVhQeExDQXpkTGZROUtlNktmOXpJWE04Q3p5VVhJU0UxOGZuanJsWlFJWUhxb3dDSDJ3UGEwaHFyMHNsQWlJNmU5dW5EVEhFRFBPQ2lpdHVmdXlIazdUMEN5eWlyZG1kVDRWY0ZvWFFpOWFURnVwSm5xWTJQUjlmcC1SQ1BjeGtidw",
    "title": "Backbase Wins Gold in the 2026 Datos Insights Impact Awards in Commercial Banking & Payments for AI and Automation",
    "source": "Business Wire",
@@ -1337,6 +1337,20 @@
     "Backbase"
    ],
    "first_seen": "2026-11-13T13:08:44Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMifkFVX3lxTFBWTDE3LWRDRndoMklaMDlqVEktSnBtWlowMFdYc1ZxZzdwT0hZemVZd0FvREhZS3FHQ3dCdlNhaVE3a2JsVFJxZ3VjaExxbEdjQTJXRDViamtlTkNvUlhHdmNPYUp4dVBqcHRKOTBQcmNWUzhOVElrT2lOSTVVQQ",
+   "title": "Backbase Wins Gold in the 2026 Datos Insights Impact Awards in Commercial Banking & Payments for AI and Automation",
+   "source": "AOL.com",
+   "published": "2026-11-12T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWTDE3LWRDRndoMklaMDlqVEktSnBtWlowMFdYc1ZxZzdwT0hZemVZd0FvREhZS3FHQ3dCdlNhaVE3a2JsVFJxZ3VjaExxbEdjQTJXRDViamtlTkNvUlhHdmNPYUp4dVBqcHRKOTBQcmNWUzhOVElrT2lOSTVVQQ?oc=5",
+   "brands": [
+    "Backbase"
+   ],
+   "first_seen": "2026-11-21T13:29:18Z",
    "countries": [],
    "regions": []
   },
