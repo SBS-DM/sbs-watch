@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:13:53Z",
+ "updated": "2026-11-29T14:17:30Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -7,6 +7,34 @@
   "Finastra"
  ],
  "articles": [
+  {
+   "id": "CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw",
+   "title": "SBS lance son IA bancaire dans un environnement protégé",
+   "source": "Brief IA",
+   "published": "2026-11-29T12:05:06Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-29T14:17:30Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMimAFBVV95cUxOWFhNdmUzOWNNUExJMWpPaTVqV3ZoSUN6TU9tcWpkbjBNdHZodkRHazJvYTdDdzBkTXVIQjJDOTVEbUhxYkMyeDJBTFB4VmJOZkxieEdYYkZ0bENSY0FnRm9fNURFek8zM2d1Z2R3S0lUc2hDTkEwRkNmd244WGhVbFAwSEhqUEFCakV6OGtIMlUtQk5udVdiMw",
+   "title": "Temenos (SWX:TEMN) Stock Looks Like A Bargain At This Price",
+   "source": "Yahoo Finance",
+   "published": "2026-11-29T08:09:51Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFhNdmUzOWNNUExJMWpPaTVqV3ZoSUN6TU9tcWpkbjBNdHZodkRHazJvYTdDdzBkTXVIQjJDOTVEbUhxYkMyeDJBTFB4VmJOZkxieEdYYkZ0bENSY0FnRm9fNURFek8zM2d1Z2R3S0lUc2hDTkEwRkNmd244WGhVbFAwSEhqUEFCakV6OGtIMlUtQk5udVdiMw?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-11-29T14:17:30Z",
+   "countries": [],
+   "regions": []
+  },
   {
    "id": "CBMitgFBVV95cUxONm1FbDA0cjhJcEptNGM5NzBWQmhxeVByalRSekFNMGktUUVGUFUyeE9UZ1VmVlk3SGFObmgyVnRwLVVTbzktMl90WEY4bi0zQWZwWUVSTEQzTHU4RmJuVFF4N29YWkF6cHRQZS12V01hM1dVQUFVc1VfaFU1M29Sd1R1YlNrc0xvN3FNRDBlNUVUZG0yOGtKeWt2Uy1TZmtRUkpKY1JqTkhCWW5OTTZ4NlZSMF9XQQ",
    "title": "BBVA Drives Its International Growth by Modernising Its Banking Platform With Finastra Universal Banking",
@@ -124,7 +152,7 @@
    "title": "African banks and AI: Backbase 2026 report",
    "source": "socialnetlink.org",
    "published": "2026-11-27T09:53:05Z",
-   "lang": "en",
+   "lang": "fr",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbEs1cVJHMm9NdElYbndNMjRZTlFhNXVQZnQ5ZDBzN0h6Y0Vxb1EzOTktM1l0SGVnVDctWVhCSjdzYXNFQVhZQXNvWTVLVTBYWC01SFJkcW1jLVJoTklhLVpDNkdSREpXQWxXQXNRdmZnTE16OXNUZlBNcExfM1NiQnRWczhvdw?oc=5",
    "brands": [
     "Backbase"
@@ -286,6 +314,20 @@
    "regions": []
   },
   {
+   "id": "CBMi0wFBVV95cUxOb3YyM29Ba1JvOWxxLUhZMzg1V0NuSzl4cS1XQ0tYdW43LXhNdmpaQzRqR05BdTA5S1VhUHdtUm9GY19nbWdjZjA2d2Z3UzA5eFNMTlZTQ1M3MVBqakdhYWZ3YnZTUDJBTWUwVnJHbUFVY0puX0hRRVhoeC1WVTBBN0JIZWtvMjdjVF9NVG1NdzZXa21FeF96WG5Pb093TmRRSjFXenp6cW82dnVpZ2QwU2xkdEoyaEtxUk9ITTF3Rjdod054Yl9oZ3h3Wkp1Z2RqX1JV0gHTAUFVX3lxTE5vdjIzb0FrUm85bHEtSFkzODVXQ25LOXhxLVdDS1h1bjcteE12alpDNGpHTkF1MDlLVWFQd21Sb0ZjX2dtZ2NmMDZ3ZndTMDl4U0xOVlNDUzcxUGpqR2FhZndidlNQMkFNZTBWckdtQVVjSm5fSFFFWGh4LVZVMEE3Qkhla28yN2NUX01UbU13NldrbUV4X3pYbk9vT3dOZFFKMVd6enpxbzZ2dWlnZDBTbGR0SjJoS3FST0hNMXdGN2h3TnhiX2hneHdaSnVnZGpfUlU",
+   "title": "74Software envisage une réorganisation de SBS touchant environ 350 postes dans le monde...",
+   "source": "Fortuneo",
+   "published": "2026-11-26T07:54:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb3YyM29Ba1JvOWxxLUhZMzg1V0NuSzl4cS1XQ0tYdW43LXhNdmpaQzRqR05BdTA5S1VhUHdtUm9GY19nbWdjZjA2d2Z3UzA5eFNMTlZTQ1M3MVBqakdhYWZ3YnZTUDJBTWUwVnJHbUFVY0puX0hRRVhoeC1WVTBBN0JIZWtvMjdjVF9NVG1NdzZXa21FeF96WG5Pb093TmRRSjFXenp6cW82dnVpZ2QwU2xkdEoyaEtxUk9ITTF3Rjdod054Yl9oZ3h3Wkp1Z2RqX1JV0gHTAUFVX3lxTE5vdjIzb0FrUm85bHEtSFkzODVXQ25LOXhxLVdDS1h1bjcteE12alpDNGpHTkF1MDlLVWFQd21Sb0ZjX2dtZ2NmMDZ3ZndTMDl4U0xOVlNDUzcxUGpqR2FhZndidlNQMkFNZTBWckdtQVVjSm5fSFFFWGh4LVZVMEE3Qkhla28yN2NUX01UbU13NldrbUV4X3pYbk9vT3dOZFFKMVd6enpxbzZ2dWlnZDBTbGR0SjJoS3FST0hNMXdGN2h3TnhiX2hneHdaSnVnZGpfUlU?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-29T14:17:30Z",
+   "countries": [],
+   "regions": []
+  },
+  {
    "id": "CBMixgFBVV95cUxON05uNmYxdDIyYktwUmtTcW1QSGs4ck8ycFg5ZmZyRVRwdjVOVWdEVjJmMkdUbmxpT0trcUtlaTRXTjI0amlaaFdzbUdZNTNuTGZiUjZRSURtYTlQQ0MzdXgwSHBIX0hYU2s0RGRhVW9NM1FxWkdHZS12ek4zWS1xZmVIWXdpRVRZNTZZLTNuUnhNOC1hdkFfQkRNVlFLdkRmeVdEdElZY1QtNUQ5YnRrWVhqUURrU0ZtZk1RMGR1RzJIVE0tN1E",
    "title": "74Software : va réorganiser SBS, 350 postes pourraient être supprimés",
    "source": "Boursier.com",
@@ -331,7 +373,7 @@
    "id": "CBMilAFBVV95cUxPT1dBZDZjeXdhRVY2T2ZINnZldlh2amJ2aXgtMjJtUnd2VlIteG1oYnktZ2pVdC1kRGcxSWJ3dlE5d2t6bGZBVldpQ3ZPSkt5MG1sOTRkdmNfaDRTOTlaQWtNeDFvUDB1V0UwVXRpdk9MWHRVVjdXRzd6NnFHOXU5bUlsWFM5bVlSNHFibXdUS2x5YnBM",
    "title": "74Software annonce un projet de mesures d’optimisation pour accompagner la transformation de SBS",
    "source": "Yahoo Finance France",
-   "published": "2026-11-25T23:30:00Z",
+   "published": "2026-11-26T07:30:00Z",
    "lang": "fr",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT1dBZDZjeXdhRVY2T2ZINnZldlh2amJ2aXgtMjJtUnd2VlIteG1oYnktZ2pVdC1kRGcxSWJ3dlE5d2t6bGZBVldpQ3ZPSkt5MG1sOTRkdmNfaDRTOTlaQWtNeDFvUDB1V0UwVXRpdk9MWHRVVjdXRzd6NnFHOXU5bUlsWFM5bVlSNHFibXdUS2x5YnBM?oc=5",
    "brands": [
@@ -490,7 +532,7 @@
    "id": "CBMiZkFVX3lxTFBmWDlVT3lxMXc5WFRFUk5BT0NwUnlGX2k0bFZkNDRiRXRSMVF5V1VHUlBra0c1bDB2YjNfT3NQazdweE1rVEV1MWt5N0NmUkRLR1NWWld6c2hoNVY0UW14LW53eERkZ9IBa0FVX3lxTFBxbnZ6azBMaEFkN2MwLURhaHNEV1gzcUpmWUl4V1doTk5XcjhORnpFQmw2N1dJTTU3WDhYYW9Cbl8xNkJfeE80Q2U3TEdGRFZPbWYwcU9lazlHZVZLMHFLZ0F1aERvZFFhZWFr",
    "title": "Hackers Exploit Misconfigured Temenos Banking Platform to Deploy Web Shells Without Passwords",
    "source": "CyberSecurityNews",
-   "published": "2026-11-20T09:54:54Z",
+   "published": "2026-11-20T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmWDlVT3lxMXc5WFRFUk5BT0NwUnlGX2k0bFZkNDRiRXRSMVF5V1VHUlBra0c1bDB2YjNfT3NQazdweE1rVEV1MWt5N0NmUkRLR1NWWld6c2hoNVY0UW14LW53eERkZ9IBa0FVX3lxTFBxbnZ6azBMaEFkN2MwLURhaHNEV1gzcUpmWUl4V1doTk5XcjhORnpFQmw2N1dJTTU3WDhYYW9Cbl8xNkJfeE80Q2U3TEdGRFZPbWYwcU9lazlHZVZLMHFLZ0F1aERvZFFhZWFr?oc=5",
    "brands": [
@@ -623,6 +665,24 @@
    "regions": []
   },
   {
+   "id": "CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx",
+   "title": "Orange, Soitec, 74Software, Riber, Touax, mais aussi Hugo Boss, Ericsson et Sartorius AG ailleurs en Europe : toutes les recommandations des analystes",
+   "source": "Investir Les Echos",
+   "published": "2026-11-19T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-19T14:28:00Z",
+   "countries": [
+    "Europe (regional)"
+   ],
+   "regions": [
+    "Europe"
+   ]
+  },
+  {
    "id": "CBMijwFBVV95cUxNMUxxNHZCdHh6cEpIckhEQzNZbVh1NWp5ei1xYmY5b3JmLWgtcmw0bEFCRDVDMHYzb1pscVBHQUxyQXJfLVVGYVVoS3ctV19iMDMzX2h0M1FWcFJhekREdjNCS29uZ0Jmd3VzX0piOVpSa1J0NjNyRmhQWWRrVkt0Z290dmo3MGxuSHBMTUFlSQ",
    "title": "Daycoval Picks Temenos SaaS for Planned US Corporate Branch",
    "source": "Securities.io",
@@ -656,24 +716,6 @@
    ],
    "regions": [
     "Americas"
-   ]
-  },
-  {
-   "id": "CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx",
-   "title": "Orange, Soitec, 74Software, Riber, Touax, mais aussi Hugo Boss, Ericsson et Sartorius AG ailleurs en Europe : toutes les recommandations des analystes",
-   "source": "Investir Les Echos",
-   "published": "2026-11-19T07:45:10Z",
-   "lang": "fr",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx?oc=5",
-   "brands": [
-    "SBS"
-   ],
-   "first_seen": "2026-11-19T14:28:00Z",
-   "countries": [
-    "Europe (regional)"
-   ],
-   "regions": [
-    "Europe"
    ]
   },
   {
@@ -1162,11 +1204,25 @@
    "id": "CBMixwFBVV95cUxNYVJNZ2ZKNWhkOUZDY1pLekFEMnlxbWp1VzBOZWU5NWQ5SlpIYXJRRGQyZ3NiaFBTVU9mMGlWZmRoTGw3RHBxNkVaZjRRbkZidXJYSUN1cU8ybVlBT2pRXzFDczlrOXg1eDE0UEdHTnhZeW5RdS1CNHFiQ2hJbnhoU3FELUdBaEx0TklsVUtZUVZrWTk1TXZZbWtDZG5kSjk5RTZKRW80WXljcmhlb2xXaG9SdndwelBkSmRyNmhnelRCbzZrY3NN",
    "title": "What’s New In Investments, Funds? – Schroders WM, Backbase, Sokin, Hivemind",
    "source": "Wealth Briefing",
-   "published": "2026-11-17T07:56:05Z",
+   "published": "2026-11-17T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVJNZ2ZKNWhkOUZDY1pLekFEMnlxbWp1VzBOZWU5NWQ5SlpIYXJRRGQyZ3NiaFBTVU9mMGlWZmRoTGw3RHBxNkVaZjRRbkZidXJYSUN1cU8ybVlBT2pRXzFDczlrOXg1eDE0UEdHTnhZeW5RdS1CNHFiQ2hJbnhoU3FELUdBaEx0TklsVUtZUVZrWTk1TXZZbWtDZG5kSjk5RTZKRW80WXljcmhlb2xXaG9SdndwelBkSmRyNmhnelRCbzZrY3NN?oc=5",
    "brands": [
     "Backbase"
+   ],
+   "first_seen": "2026-11-17T14:26:41Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMinwFBVV95cUxOTFJNQl9hUnlMWFc3d3lGRG5nNDlSc3RZUTFHbXUtcm9rSFp2UmNISFRLMnJNVWxqU2F2SmNNcGVTSXJxZXM0OWhuSzV2STREdjRqRW9LeE9PejFrT0RvNi0zTTMydkFLZnR3MXVvck5meXZnQ1FaMnNsaW1GOEdVOFlmc2dBMEE4ckNDSEFZUWNHeVNmdmtCYzJ6dUVrY3c",
+   "title": "Beacon Bank adopts Finastra’s platform to modernise payments",
+   "source": "IBS Intelligence",
+   "published": "2026-11-17T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTFJNQl9hUnlMWFc3d3lGRG5nNDlSc3RZUTFHbXUtcm9rSFp2UmNISFRLMnJNVWxqU2F2SmNNcGVTSXJxZXM0OWhuSzV2STREdjRqRW9LeE9PejFrT0RvNi0zTTMydkFLZnR3MXVvck5meXZnQ1FaMnNsaW1GOEdVOFlmc2dBMEE4ckNDSEFZUWNHeVNmdmtCYzJ6dUVrY3c?oc=5",
+   "brands": [
+    "Finastra"
    ],
    "first_seen": "2026-11-17T14:26:41Z",
    "countries": [],
@@ -1183,20 +1239,6 @@
     "Backbase"
    ],
    "first_seen": "2026-11-18T14:00:23Z",
-   "countries": [],
-   "regions": []
-  },
-  {
-   "id": "CBMinwFBVV95cUxOTFJNQl9hUnlMWFc3d3lGRG5nNDlSc3RZUTFHbXUtcm9rSFp2UmNISFRLMnJNVWxqU2F2SmNNcGVTSXJxZXM0OWhuSzV2STREdjRqRW9LeE9PejFrT0RvNi0zTTMydkFLZnR3MXVvck5meXZnQ1FaMnNsaW1GOEdVOFlmc2dBMEE4ckNDSEFZUWNHeVNmdmtCYzJ6dUVrY3c",
-   "title": "Beacon Bank adopts Finastra’s platform to modernise payments",
-   "source": "IBS Intelligence",
-   "published": "2026-11-17T05:12:32Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTFJNQl9hUnlMWFc3d3lGRG5nNDlSc3RZUTFHbXUtcm9rSFp2UmNISFRLMnJNVWxqU2F2SmNNcGVTSXJxZXM0OWhuSzV2STREdjRqRW9LeE9PejFrT0RvNi0zTTMydkFLZnR3MXVvck5meXZnQ1FaMnNsaW1GOEdVOFlmc2dBMEE4ckNDSEFZUWNHeVNmdmtCYzJ6dUVrY3c?oc=5",
-   "brands": [
-    "Finastra"
-   ],
-   "first_seen": "2026-11-17T14:26:41Z",
    "countries": [],
    "regions": []
   },
@@ -1742,7 +1784,7 @@
    "id": "CBMiqwFBVV95cUxNamtOSm9oQVZNdmsyOUNLcDhTOGtuVnA3SmREUDlVTFBXS3FYM1E1dnRWalJQWWtYRmJCMGZubzNLMmtOaGRCS1FKbDZWTjJ6REtpd2xPUG5IWWFMSWFSOVBjYUZXN0NGazloRzBTTTlpUUNlRFdsMm9ZQlkzcG9BTExJbm1VVU84VnVVaEUySU8yZ1dGSnAzNUxYMWdJNjVRc3B5aTJVdlNwbHc",
    "title": "Wahda Bank partners with Backbase to launch digital banking in Libya",
    "source": "IBS Intelligence",
-   "published": "2026-11-04T11:41:54Z",
+   "published": "2026-11-04T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNamtOSm9oQVZNdmsyOUNLcDhTOGtuVnA3SmREUDlVTFBXS3FYM1E1dnRWalJQWWtYRmJCMGZubzNLMmtOaGRCS1FKbDZWTjJ6REtpd2xPUG5IWWFMSWFSOVBjYUZXN0NGazloRzBTTTlpUUNlRFdsMm9ZQlkzcG9BTExJbm1VVU84VnVVaEUySU8yZ1dGSnAzNUxYMWdJNjVRc3B5aTJVdlNwbHc?oc=5",
    "brands": [
