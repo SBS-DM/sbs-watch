@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:55:10Z",
+ "updated": "2026-12-03T05:03:33Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -7,6 +7,34 @@
   "Finastra"
  ],
  "articles": [
+  {
+   "id": "CBMi0wFBVV95cUxPVDZrYjVvSVR2dWYzVzlkUTdlZFppU3BOZmI2UTJrVnVkN2xjZzJWWXYyeE1jYTE1cjFDSTJXeUU5dXJqLTZIMWcyOWhRSFk1Mm1EYlFyQ2V0cUxtWlgzd1MyQ2VLT0ZXdHJIM1NDNjk4eVN4cWNMZndfUzV6aTlaMTB5QWpDOG5zMXJrekVtVTZtVnMxbi1wYXVzZkRsaXQ4c0xzNEUzY1RuNjZ5MXRRRGxkdGRYTjgwMldFQ1E4NWRMbE1hSkRlY3J0d2hQQS01Wngw",
+   "title": "74Software dévoile un plan de transformation pour sa filiale SBS",
+   "source": "Les Echos",
+   "published": "2026-12-02T16:00:35Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVDZrYjVvSVR2dWYzVzlkUTdlZFppU3BOZmI2UTJrVnVkN2xjZzJWWXYyeE1jYTE1cjFDSTJXeUU5dXJqLTZIMWcyOWhRSFk1Mm1EYlFyQ2V0cUxtWlgzd1MyQ2VLT0ZXdHJIM1NDNjk4eVN4cWNMZndfUzV6aTlaMTB5QWpDOG5zMXJrekVtVTZtVnMxbi1wYXVzZkRsaXQ4c0xzNEUzY1RuNjZ5MXRRRGxkdGRYTjgwMldFQ1E4NWRMbE1hSkRlY3J0d2hQQS01Wngw?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-03T05:03:33Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMimwFBVV95cUxOeFIzZ1RZSjlkSHBhR3RWdTE0ZFhRb0IzclFYc0RYX05MMU5GOVNJMWdvZ01LQ2l0N1paaTJzYmxTdFdTSERUVzluRXFhWlJYOTYxUHo2cy1UeHl6SENGcU5OUVZ6VTY5Z2FOVVVJZHZPWTVIaGNXQ3pUX1R3c1NaaXFmelFfTEFqVEM1S0hNSGc3NHdFVU1nSmVYZw",
+   "title": "Lama AI and Finastra partner to speed up loan processing",
+   "source": "IBS Intelligence",
+   "published": "2026-12-02T04:36:47Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeFIzZ1RZSjlkSHBhR3RWdTE0ZFhRb0IzclFYc0RYX05MMU5GOVNJMWdvZ01LQ2l0N1paaTJzYmxTdFdTSERUVzluRXFhWlJYOTYxUHo2cy1UeHl6SENGcU5OUVZ6VTY5Z2FOVVVJZHZPWTVIaGNXQ3pUX1R3c1NaaXFmelFfTEFqVEM1S0hNSGc3NHdFVU1nSmVYZw?oc=5",
+   "brands": [
+    "Finastra"
+   ],
+   "first_seen": "2026-12-03T05:03:33Z",
+   "countries": [],
+   "regions": []
+  },
   {
    "id": "CBMijwFBVV95cUxNUzZsYng5NWcyVVhFcF9LdEMteVFQX0RLNDRmNlhULWxLNjd0OFhWakJJVWtSZGJ3TG96UkxuUXdsWGo3a2dWRldNUUdjdXF1eExRNmQtUWc0S2xBb0N1RTYxTmdnQ1VIY25MYS1DdlBiOHY0aWRYVkEwSmQyc1p5V0xxOWJiSUowb2prVUF1RQ",
    "title": "Banco Daycoval Picks Temenos Platform for US Push",
@@ -194,6 +222,20 @@
     "SBS"
    ],
    "first_seen": "2026-11-30T16:57:03Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMikwFBVV95cUxQNmFXZjBQRG4yemR2eERMWVg3M010WTFMZTlaeFJnU05PMXdPbGFTT3lyRFkzV0lzcHYyZ1pSelJScVlFNDdIUGRyZG9GMktZZnd3Mi1EaHp5Nmg5bzRqS3FzWVo1amYxMzNlR2xCZnhqUEQ0eWNUdVlIR3FOYVZYNUZUOHU2UWRjX1F3dEhLOXpHZ1k",
+   "title": "SBS Launches Its Banking AI in a Secure Environment",
+   "source": "Brief IA",
+   "published": "2026-11-29T12:05:06Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNmFXZjBQRG4yemR2eERMWVg3M010WTFMZTlaeFJnU05PMXdPbGFTT3lyRFkzV0lzcHYyZ1pSelJScVlFNDdIUGRyZG9GMktZZnd3Mi1EaHp5Nmg5bzRqS3FzWVo1amYxMzNlR2xCZnhqUEQ0eWNUdVlIR3FOYVZYNUZUOHU2UWRjX1F3dEhLOXpHZ1k?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-03T05:03:33Z",
    "countries": [],
    "regions": []
   },
@@ -899,7 +941,7 @@
   {
    "id": "CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx",
    "title": "Orange, Soitec, 74Software, Riber, Touax, mais aussi Hugo Boss, Ericsson et Sartorius AG ailleurs en Europe : toutes les recommandations des analystes",
-   "source": "Investir Les Echos",
+   "source": "Les Echos",
    "published": "2026-11-19T08:00:00Z",
    "lang": "fr",
    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx?oc=5",
@@ -943,6 +985,24 @@
     "SBS"
    ],
    "first_seen": "2026-12-01T23:55:10Z",
+   "countries": [
+    "France"
+   ],
+   "regions": [
+    "Europe"
+   ]
+  },
+  {
+   "id": "CBMiiAJBVV95cUxPaWFqLWlaZU4zaDgycF8zQm1qb2l4OVhLbnpYNVJUMlJ5dzdwcGgzbUFZZjI0MDVWMkxpMGFrTDVOMVdadGRVMmtLTGUtYnVnUmltNUdWeDZJTlIzYTJ4eEhiRmFtenhCZjJ4UXgwcW5INmZIUllEdENGOHI5N1NORXJtdTlXQXBKeHk2amM4NXJ6ZDV1TWtTci1YVmtjdWktbzI5cVROUnZPSG5WMENUQWFvUVk2cFdQUXlXa1ZiZUN6b3dDVVhRMThSSzhRYTlEbHNXeDVzR0RlQkE1aUNsZGRBUTVIalBPazVWc2d2UUxOU013R2hQRll1OUw0M1k1dTBYQ2NNU3Y",
+   "title": "Avis d'analystes France : Orange et 74Software couverts à l'achat",
+   "source": "Bourse Direct",
+   "published": "2026-11-19T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaWFqLWlaZU4zaDgycF8zQm1qb2l4OVhLbnpYNVJUMlJ5dzdwcGgzbUFZZjI0MDVWMkxpMGFrTDVOMVdadGRVMmtLTGUtYnVnUmltNUdWeDZJTlIzYTJ4eEhiRmFtenhCZjJ4UXgwcW5INmZIUllEdENGOHI5N1NORXJtdTlXQXBKeHk2amM4NXJ6ZDV1TWtTci1YVmtjdWktbzI5cVROUnZPSG5WMENUQWFvUVk2cFdQUXlXa1ZiZUN6b3dDVVhRMThSSzhRYTlEbHNXeDVzR0RlQkE1aUNsZGRBUTVIalBPazVWc2d2UUxOU013R2hQRll1OUw0M1k1dTBYQ2NNU3Y?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-20T13:00:38Z",
    "countries": [
     "France"
    ],
@@ -997,24 +1057,6 @@
     "SBS"
    ],
    "first_seen": "2026-11-19T14:28:00Z",
-   "countries": [
-    "France"
-   ],
-   "regions": [
-    "Europe"
-   ]
-  },
-  {
-   "id": "CBMiiAJBVV95cUxPaWFqLWlaZU4zaDgycF8zQm1qb2l4OVhLbnpYNVJUMlJ5dzdwcGgzbUFZZjI0MDVWMkxpMGFrTDVOMVdadGRVMmtLTGUtYnVnUmltNUdWeDZJTlIzYTJ4eEhiRmFtenhCZjJ4UXgwcW5INmZIUllEdENGOHI5N1NORXJtdTlXQXBKeHk2amM4NXJ6ZDV1TWtTci1YVmtjdWktbzI5cVROUnZPSG5WMENUQWFvUVk2cFdQUXlXa1ZiZUN6b3dDVVhRMThSSzhRYTlEbHNXeDVzR0RlQkE1aUNsZGRBUTVIalBPazVWc2d2UUxOU013R2hQRll1OUw0M1k1dTBYQ2NNU3Y",
-   "title": "Avis d'analystes France : Orange et 74Software couverts à l'achat",
-   "source": "Bourse Direct",
-   "published": "2026-11-19T07:38:00Z",
-   "lang": "fr",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPaWFqLWlaZU4zaDgycF8zQm1qb2l4OVhLbnpYNVJUMlJ5dzdwcGgzbUFZZjI0MDVWMkxpMGFrTDVOMVdadGRVMmtLTGUtYnVnUmltNUdWeDZJTlIzYTJ4eEhiRmFtenhCZjJ4UXgwcW5INmZIUllEdENGOHI5N1NORXJtdTlXQXBKeHk2amM4NXJ6ZDV1TWtTci1YVmtjdWktbzI5cVROUnZPSG5WMENUQWFvUVk2cFdQUXlXa1ZiZUN6b3dDVVhRMThSSzhRYTlEbHNXeDVzR0RlQkE1aUNsZGRBUTVIalBPazVWc2d2UUxOU013R2hQRll1OUw0M1k1dTBYQ2NNU3Y?oc=5",
-   "brands": [
-    "SBS"
-   ],
-   "first_seen": "2026-11-20T13:00:38Z",
    "countries": [
     "France"
    ],
@@ -1195,6 +1237,20 @@
     "Backbase"
    ],
    "first_seen": "2026-11-18T14:00:23Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMiiAFBVV95cUxQNjFfWjhCOHJtRmhWX085RzU5MFNYWXJUT0l3N1lnMGhXV0YzTHRNdFBsSEdvVkFEaW1uMUUzeEloUm1zbnNJXzU4d19nVnQ2b2JkdGRuTWNYTng3Z1NhSjgyOUI5cEpueXpJdGpHQmF4WmtzZk9uVkhhenJSeDhXVnNfRlFITnVh",
+   "title": "Schroders Wealth Picks Backbase for Digital Platform",
+   "source": "Wisevoter",
+   "published": "2026-11-18T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNjFfWjhCOHJtRmhWX085RzU5MFNYWXJUT0l3N1lnMGhXV0YzTHRNdFBsSEdvVkFEaW1uMUUzeEloUm1zbnNJXzU4d19nVnQ2b2JkdGRuTWNYTng3Z1NhSjgyOUI5cEpueXpJdGpHQmF4WmtzZk9uVkhhenJSeDhXVnNfRlFITnVh?oc=5",
+   "brands": [
+    "Backbase"
+   ],
+   "first_seen": "2026-12-03T05:03:33Z",
    "countries": [],
    "regions": []
   },
