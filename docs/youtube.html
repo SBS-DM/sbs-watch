@@ -109,6 +109,13 @@
   .vids .views { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .vids .views b { display: block; font-size: 16px; }
   .vids .views span { font-size: 12px; color: var(--muted); }
+  .report-btn { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 8px; text-decoration: none; }
+  .report-btn:hover { border-color: var(--ink); }
+  .report-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .lang.team { border-color: #e8890c; color: #b35c00; cursor: help; }
+  @media print { .report-btn { display: none !important; } }
+  .report { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+  @media screen and (max-width: 760px) { .report { margin-left: 0; width: 100%; align-items: flex-start; } .report-actions { justify-content: flex-start; } }
   .notice { display: flex; gap: 12px; align-items: flex-start; margin-top: 14px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; }
   .notice svg.i { width: 20px; height: 20px; color: var(--accent); margin-top: 1px; }
   .notice b { display: block; margin-bottom: 2px; }
@@ -139,7 +146,9 @@
     <div><label>Published</label><span class="seg" id="period"><button data-v="30" aria-pressed="true">30 days</button><button data-v="90">90 days</button><button data-v="365">12 months</button></span></div>
     <div><label>Language</label><span class="seg" id="lang"><button data-v="all" aria-pressed="true">All</button><button data-v="en">EN</button><button data-v="fr">FR</button></span></div>
     <div><label>Source</label><span class="seg" id="source"><button data-v="all" aria-pressed="true">All</button><button data-v="official">Brand channels</button><button data-v="third">Third-party</button></span></div>
-    <div class="updated" id="updated"></div>
+    <div><label>Found by</label><span class="seg" id="origin"><button data-v="all" aria-pressed="true">All</button><button data-v="crawler">Crawler</button><button data-v="team">Team reports</button></span></div>
+    <div class="report"><div class="report-actions"><a class="report-btn" id="report-missing" href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Report a missing video</a></div>
+      <div class="updated" id="updated"></div></div>
   </div>
 
   <div class="notice" id="notice" role="status" hidden><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><div><b id="notice-title"></b><p id="notice-text"></p></div></div>
@@ -181,13 +190,19 @@
       <ul class="vids" id="list"></ul>
       <div class="more" id="more"></div>
     </section>
+    <section class="card">
+      <h2>Reported by team</h2>
+      <p class="sub">Videos teammates reported as missing. The share the crawler also had is a rough, ongoing check of its coverage.</p>
+      <div id="reported"></div>
+    </section>
   </div>
 
   <p class="note">Source: YouTube Data API. "Brand channels" are every upload from each brand's official channel; "third-party" videos come from YouTube search and count only if the title or description names the brand alongside banking words. View, like and comment counts are refreshed on every daily run. Rules are in <a href="https://github.com/SBS-DM/sbs-watch/blob/main/collector/brands.json">collector/brands.json</a>.</p>
 </main>
 
+<script src="assets/reported.js"></script>
 <script>
-const state = { period: 30, lang: "all", source: "all", metric: "videos", brand: "all", query: "", sort: "views", shown: 20 };
+const state = { period: 30, lang: "all", source: "all", origin: "all", metric: "videos", brand: "all", query: "", sort: "views", shown: 20 };
 let DATA = null;
 const COLORS = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6"];
 const DARK_TEXT_SLOTS = new Set([3]);
@@ -202,7 +217,7 @@ const fmtNum = n => n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M" : 
 function inPeriod() {
   const since = Date.now() - state.period * 86400000;
   return DATA.videos.filter(v => Date.parse(v.published) >= since && (state.lang === "all" || v.lang === state.lang) &&
-    (state.source === "all" || (state.source === "official") === !!v.official));
+    (state.source === "all" || (state.source === "official") === !!v.official) && originOk(state, v));
 }
 
 function sums(videos, field) {
@@ -287,7 +302,7 @@ function renderTables(vids) {
 
   const langs = ["en", "fr"];
   const since = Date.now() - state.period * 86400000;
-  const all = DATA.videos.filter(v => Date.parse(v.published) >= since && (state.source === "all" || (state.source === "official") === !!v.official));
+  const all = DATA.videos.filter(v => Date.parse(v.published) >= since && (state.source === "all" || (state.source === "official") === !!v.official) && originOk(state, v));
   const cell = (b, l) => all.filter(v => v.lang === l && v.brands.includes(b)).length;
   $("bylang").innerHTML = `<tr><th>Brand</th>${langs.map(l => `<th class="n">${l.toUpperCase()}</th>`).join("")}<th class="n">Total</th></tr>` +
     DATA.brands.map(b => { const v = langs.map(l => cell(b, l)); return `<tr><td><span class="tag">${dot(b)}${esc(b)}</span></td>${v.map(n => `<td class="n">${n}</td>`).join("")}<td class="n"><b>${v.reduce((s, n) => s + n, 0)}</b></td></tr>`; }).join("");
@@ -305,7 +320,7 @@ function renderList(vids) {
   $("list").innerHTML = rows.slice(0, state.shown).map(v => `<li>
       <a href="${esc(v.url)}" target="_blank" rel="noopener"><img src="${esc(v.thumbnail)}" alt="" loading="lazy"></a>
       <div><a class="t" href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>
-        <div class="meta">${v.brands.map(b => `<span class="tag">${dot(b)}${esc(b)}</span>`).join("")}<span>${esc(v.channel)}</span>${v.official ? `<span class="lang">Brand channel</span>` : ""}<span>${fmtDay(v.published.slice(0, 10))}</span><span class="lang">${esc(v.lang)}</span></div></div>
+        <div class="meta">${v.brands.map(b => `<span class="tag">${dot(b)}${esc(b)}</span>`).join("")}<span>${esc(v.channel)}</span>${v.official ? `<span class="lang">Brand channel</span>` : ""}${reportTag(v)}<span>${fmtDay(v.published.slice(0, 10))}</span><span class="lang">${esc(v.lang)}</span></div></div>
       <div class="views"><b>${fmtNum(v.views)}</b><span>views · ${fmtNum(v.likes)} likes</span></div></li>`).join("") || `<li class="empty">No videos match.</li>`;
   $("more").innerHTML = rows.length > state.shown ? `<button id="show-more">Show more (${rows.length - state.shown} left)</button>` : "";
 
@@ -326,13 +341,16 @@ function renderNotice(items) {
   const filters = [`last ${pressed("period").textContent}`];
   if (state.lang !== "all") filters.push(LANGS[state.lang] || state.lang);
   if (state.source !== "all") filters.push(pressed("source").textContent);
+  if (state.origin !== "all") filters.push(pressed("origin").textContent);
   $("notice-title").textContent = `No videos match these filters (${filters.join(" · ")})`;
   $("notice-text").textContent = `This isn't an error. The collector last ran on ${new Date(DATA.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })} and found no videos about ${DATA.brands.slice(0, -1).join(", ")} or ${DATA.brands.at(-1)} for this selection. Try a longer period, or set the other filters back to All.`;
+  if (state.origin === "team") $("notice-text").textContent = `Nobody has reported a missing video for this selection yet. If you find one, use "Report a missing video" above.`;
 }
 
 function render() {
   const vids = inPeriod();
   renderNotice(vids);
+  renderReportCard("video");
   renderTiles(vids); renderSov(vids); renderTrend(vids); renderTables(vids); renderList(vids);
 }
 
@@ -352,10 +370,11 @@ function showSetup() {
     <li>Run the <b>Collect data</b> workflow from the Actions tab, or wait for the next daily run.</li></ol></section>`;
 }
 
-fetch("data/youtube.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(data => {
+fetch("data/youtube.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(); return r.json(); }).then(async data => {
   DATA = data;
+  await mergeReported(DATA, "videos", "youtube");
   $("updated").textContent = "Updated " + new Date(data.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" });
-  bindSeg("period", "period", Number); bindSeg("lang", "lang", String); bindSeg("source", "source", String);
+  bindSeg("period", "period", Number); bindSeg("lang", "lang", String); bindSeg("source", "source", String); bindSeg("origin", "origin", String);
   bindSeg("metric", "metric", String, () => renderSov(inPeriod()));
   render();
 }).catch(showSetup);

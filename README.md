@@ -46,6 +46,15 @@ Reddit closed its free feeds and now requires approval and a commercial contract
 - **Usage:** 8 searches per daily run. Run `python collector/collect_reddit.py --backfill` once to search the past year.
 - **Limits:** only threads the search engine has indexed; dates are approximate; no upvote or comment counts.
 
+## Reporting items the monitors missed
+
+Each monitor has a **Report a missing headline / video / thread** button. It opens a short GitHub form (`.github/ISSUE_TEMPLATE/missed-item.yml`): monitor, link, title, brands, date, language, publisher and a note.
+
+- When the form is submitted, the **Add reported item** workflow runs `collector/add_missed.py`, which validates the form, saves the item to `docs/data/missed.json`, replies on the issue and closes it. Editing the issue updates the item.
+- Only submissions from people with access to the repository are processed. The repository is public, so anyone can read what is written in the form.
+- The dashboards merge reported items into their lists. If the crawler also found the item (same Reddit thread or YouTube video, or the same headline for news), it is counted once and tagged *crawler found it too*; otherwise it is tagged *missed by crawler*.
+- The **Found by** filter (All / Crawler / Team reports) separates the two, and the **Reported by team** card shows, per brand, how many reported items the crawler also had. That share is a rough, ongoing check of each crawler's coverage.
+
 ## Roadmap
 
 - [x] **Phase 0: feasibility and workspace.** Feasibility map, team site and repository.

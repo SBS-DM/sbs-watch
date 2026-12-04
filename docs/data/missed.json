@@ -1,0 +1,77 @@
+{
+ "updated": "2026-12-04T15:00:00Z",
+ "items": [
+  {
+   "id": "seed1",
+   "issue": null,
+   "monitor": "reddit",
+   "url": "https://www.reddit.com/r/fintech/comments/1y64422/temenos_transactt24/",
+   "key": "1y64422",
+   "title": "Temenos Transact/T24",
+   "brands": [
+    "Temenos"
+   ],
+   "published": null,
+   "reported_at": "2026-12-04T15:00:00Z",
+   "lang": "en",
+   "source": "r/fintech",
+   "note": "Found by searching Reddit directly during the December 2026 accuracy check; post date not recorded.",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "seed2",
+   "issue": null,
+   "monitor": "reddit",
+   "url": "https://www.reddit.com/r/fintech/comments/1x038ed/credit_union_los_admins_how_flexible_is_the/",
+   "key": "1x038ed",
+   "title": "Credit union LOS admins: how flexible is the…",
+   "brands": [
+    "Temenos"
+   ],
+   "published": null,
+   "reported_at": "2026-12-04T15:00:00Z",
+   "lang": "en",
+   "source": "r/fintech",
+   "note": "Found by searching Reddit directly during the December 2026 accuracy check; post date not recorded.",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "seed3",
+   "issue": null,
+   "monitor": "reddit",
+   "url": "https://www.reddit.com/r/careerquestions/comments/1wt40us/temenos_t24_consultant_at_systems_ltd/",
+   "key": "1wt40us",
+   "title": "Temenos T24 consultant at Systems Ltd",
+   "brands": [
+    "Temenos"
+   ],
+   "published": null,
+   "reported_at": "2026-12-04T15:00:00Z",
+   "lang": "en",
+   "source": "r/careerquestions",
+   "note": "Found by searching Reddit directly during the December 2026 accuracy check; post date not recorded.",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "seed4",
+   "issue": null,
+   "monitor": "reddit",
+   "url": "https://www.reddit.com/r/developersPak/comments/1wq6a6p/temenos_t24_consultant_at_systems_ltd/",
+   "key": "1wq6a6p",
+   "title": "Temenos T24 consultant at Systems Ltd",
+   "brands": [
+    "Temenos"
+   ],
+   "published": null,
+   "reported_at": "2026-12-04T15:00:00Z",
+   "lang": "en",
+   "source": "r/developersPak",
+   "note": "Found by searching Reddit directly during the December 2026 accuracy check; post date not recorded.",
+   "countries": [],
+   "regions": []
+  }
+ ]
+}

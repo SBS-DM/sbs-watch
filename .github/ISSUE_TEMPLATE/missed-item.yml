@@ -1,0 +1,69 @@
+name: Report a missing article, video or thread
+description: Something about SBS, Temenos, Backbase or Finastra that a monitor didn't pick up. It is added to the site automatically.
+title: "[Missing item] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill this in and submit. A bot adds the item to the monitor within a couple of minutes, tagged **Reported by team**, and closes this issue. This repository is public, so anyone can read what you write here.
+  - type: dropdown
+    id: monitor
+    attributes:
+      label: Monitor
+      options:
+        - Google News
+        - YouTube
+        - Reddit
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The article, video or Reddit thread URL.
+      placeholder: https://www.reddit.com/r/fintech/comments/...
+    validations:
+      required: true
+  - type: input
+    id: item_title
+    attributes:
+      label: Title
+      description: The headline, video title or thread title, as shown.
+    validations:
+      required: true
+  - type: checkboxes
+    id: brands
+    attributes:
+      label: Brands
+      description: Which tracked brands is it about?
+      options:
+        - label: SBS
+        - label: Temenos
+        - label: Backbase
+        - label: Finastra
+  - type: input
+    id: published
+    attributes:
+      label: Published date
+      description: Optional. YYYY-MM-DD. If you leave it empty, today's date is used.
+      placeholder: "2026-12-04"
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - English
+        - French
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Publisher, channel or subreddit
+      description: Optional for Reddit (read from the link).
+      placeholder: FinTech Futures
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: Optional. Why it matters, or where you found it.

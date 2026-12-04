@@ -43,6 +43,11 @@
   .updated { font-size: 12.5px; color: var(--muted); }
   .geo { font-size: 12px; }
   .print-only { display: none; }
+  .report-btn { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 8px; text-decoration: none; }
+  .report-btn:hover { border-color: var(--ink); }
+  .report-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+  .lang.team { border-color: #e8890c; color: #b35c00; cursor: help; }
+  @media print { .report-btn { display: none !important; } }
   .notice { display: flex; gap: 12px; align-items: flex-start; margin-top: 14px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; }
   .notice svg.i { width: 20px; height: 20px; color: var(--accent); margin-top: 1px; }
   .notice b { display: block; margin-bottom: 2px; }
@@ -144,8 +149,10 @@
     <div><label>Period</label><span class="seg" id="period"><button data-v="7">7 days</button><button data-v="30" aria-pressed="true">30 days</button><button data-v="90">90 days</button></span></div>
     <div><label>Language</label><span class="seg" id="lang"><button data-v="all" aria-pressed="true">All</button><button data-v="en">EN</button><button data-v="fr">FR</button></span></div>
     <div><label>Region</label><span class="seg" id="region"><button data-v="all" aria-pressed="true">All</button><button data-v="Europe">Europe</button><button data-v="Middle East &amp; Africa">ME &amp; Africa</button><button data-v="Americas">Americas</button><button data-v="Asia-Pacific">Asia-Pacific</button><button data-v="none">Not specified</button></span></div>
+    <div><label>Found by</label><span class="seg" id="origin"><button data-v="all" aria-pressed="true">All</button><button data-v="crawler">Crawler</button><button data-v="team">Team reports</button></span></div>
     <div class="report">
-      <button class="print-btn" id="print" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download report</button>
+      <div class="report-actions"><a class="report-btn" id="report-missing" href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Report a missing headline</a>
+      <button class="print-btn" id="print" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download report</button></div>
       <div class="updated" id="updated"></div>
     </div>
   </div>
@@ -202,13 +209,19 @@
     <div class="more" id="more"></div>
   </section>
 
+    <section class="card">
+      <h2>Reported by team</h2>
+      <p class="sub">Headlines teammates reported as missing. The share the crawler also had is a rough, ongoing check of its coverage.</p>
+      <div id="reported"></div>
+    </section>
   </div>
 
   <p class="note">Source: Google News RSS search, filtered to headlines that name the brand, with stock-ticker and share-disclosure items removed. Counts cover headlines only, not article text, and depend on which outlets Google News indexes. Regions come from place names in the headline; headlines that name no place are "Not specified". Rules are in <a href="https://github.com/SBS-DM/sbs-watch/blob/main/collector/brands.json">collector/brands.json</a>.</p>
 </main>
 
+<script src="assets/reported.js"></script>
 <script>
-const state = { period: 30, lang: "all", region: "all", brand: "all", query: "", shown: 40 };
+const state = { period: 30, lang: "all", region: "all", origin: "all", brand: "all", query: "", shown: 40 };
 const REGIONS = ["Europe", "Middle East & Africa", "Americas", "Asia-Pacific"];
 let DATA = null;
 const COLORS = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6"];
@@ -227,7 +240,7 @@ const sincePeriod = () => Date.now() - state.period * 86400000;
 
 function inPeriod() {
   const since = sincePeriod();
-  return DATA.articles.filter(a => Date.parse(a.published) >= since && langOk(a) && regionOk(a));
+  return DATA.articles.filter(a => Date.parse(a.published) >= since && langOk(a) && regionOk(a) && originOk(state, a));
 }
 
 function countBy(articles) {
@@ -239,7 +252,7 @@ function countBy(articles) {
 function renderTiles(arts) {
   const counts = countBy(arts);
   const prevSince = Date.now() - 2 * state.period * 86400000, since = Date.now() - state.period * 86400000;
-  const prev = countBy(DATA.articles.filter(a => { const t = Date.parse(a.published); return t >= prevSince && t < since && langOk(a) && regionOk(a); }));
+  const prev = countBy(DATA.articles.filter(a => { const t = Date.parse(a.published); return t >= prevSince && t < since && langOk(a) && regionOk(a) && originOk(state, a); }));
   const total = Object.values(counts).reduce((s, n) => s + n, 0) || 1;
   $("tiles").innerHTML = DATA.brands.map(b => {
     const share = Math.round(counts[b] / total * 100);
@@ -340,7 +353,7 @@ function renderList(arts) {
   $("brand-chips").innerHTML = [["all", "All brands"], ...DATA.brands.map(b => [b, b])].map(([v, label]) =>
     `<button class="chip" data-v="${esc(v)}" aria-pressed="${state.brand === v}">${v === "all" ? "" : dot(v)}${esc(label)}</button>`).join("") +
     `<input class="search" id="search" type="search" placeholder="Search headlines or publishers" value="${esc(state.query)}">`;
-  $("list").innerHTML = rows.slice(0, state.shown).map(a => `<li><div class="date">${fmtDay(a.published.slice(0, 10))}</div><div><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="meta">${a.brands.map(b => `<span class="tag">${dot(b)}${esc(b)}</span>`).join("")}<span>${esc(a.source)}</span><span class="lang">${esc(a.lang)}</span>${(a.countries || []).length ? `<span class="geo">${esc(a.countries.join(", "))}</span>` : ""}</div></div></li>`).join("") || `<li class="empty">No headlines match.</li>`;
+  $("list").innerHTML = rows.slice(0, state.shown).map(a => `<li><div class="date">${fmtDay(a.published.slice(0, 10))}</div><div><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a><div class="meta">${a.brands.map(b => `<span class="tag">${dot(b)}${esc(b)}</span>`).join("")}<span>${esc(a.source)}</span><span class="lang">${esc(a.lang)}</span>${reportTag(a)}${(a.countries || []).length ? `<span class="geo">${esc(a.countries.join(", "))}</span>` : ""}</div></div></li>`).join("") || `<li class="empty">No headlines match.</li>`;
   $("more").innerHTML = rows.length > state.shown ? `<button id="show-more">Show more (${rows.length - state.shown} left)</button>` : "";
 
   $("brand-chips").querySelectorAll(".chip").forEach(btn => btn.onclick = () => { state.brand = btn.dataset.v; state.shown = 40; renderList(inPeriod()); });
@@ -367,7 +380,7 @@ function renderGeo(arts) {
 function printHeader() {
   const pressed = id => document.querySelector(`#${id} button[aria-pressed="true"]`).textContent;
   const brand = state.brand === "all" ? "All brands" : state.brand;
-  $("print-head").innerHTML = `<b>Report filters:</b> last ${pressed("period")} · language: ${esc(pressed("lang"))} · region: ${esc(pressed("region"))} · headline list: ${esc(brand)}${state.query ? ` matching "${esc(state.query)}"` : ""} · printed ${new Date().toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
+  $("print-head").innerHTML = `<b>Report filters:</b> last ${pressed("period")} · language: ${esc(pressed("lang"))} · region: ${esc(pressed("region"))} · found by: ${esc(pressed("origin"))} · headline list: ${esc(brand)}${state.query ? ` matching "${esc(state.query)}"` : ""} · printed ${new Date().toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
 }
 
 function renderNotice(items) {
@@ -380,13 +393,16 @@ function renderNotice(items) {
   const filters = [`last ${pressed("period").textContent}`];
   if (state.lang !== "all") filters.push(LANGS[state.lang] || state.lang);
   if (state.region !== "all") filters.push(pressed("region").textContent);
+  if (state.origin !== "all") filters.push(pressed("origin").textContent);
   $("notice-title").textContent = `No headlines match these filters (${filters.join(" · ")})`;
   $("notice-text").textContent = `This isn't an error. The collector last ran on ${new Date(DATA.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })} and found no headlines about ${DATA.brands.slice(0, -1).join(", ")} or ${DATA.brands.at(-1)} for this selection. Try a longer period, or set the other filters back to All.`;
+  if (state.origin === "team") $("notice-text").textContent = `Nobody has reported a missing headline for this selection yet. If you find one, use "Report a missing headline" above.`;
 }
 
 function render() {
   const arts = inPeriod();
   renderNotice(arts);
+  renderReportCard("headline");
   renderTiles(arts); renderSov(arts); renderTrend(arts); renderTables(arts); renderGeo(arts); renderList(arts);
 }
 
@@ -397,10 +413,11 @@ function bindSeg(id, key, parse) {
   });
 }
 
-fetch("data/news.json", { cache: "no-store" }).then(r => r.json()).then(data => {
+fetch("data/news.json", { cache: "no-store" }).then(r => r.json()).then(async data => {
   DATA = data;
+  await mergeReported(DATA, "articles", "news");
   $("updated").textContent = "Updated " + new Date(data.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" });
-  bindSeg("period", "period", Number); bindSeg("lang", "lang", String); bindSeg("region", "region", String);
+  bindSeg("period", "period", Number); bindSeg("lang", "lang", String); bindSeg("region", "region", String); bindSeg("origin", "origin", String);
   $("print").onclick = () => { printHeader(); window.print(); };
   window.addEventListener("beforeprint", printHeader);
   render();

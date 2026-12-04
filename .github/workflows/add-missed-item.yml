@@ -1,0 +1,67 @@
+name: Add reported item
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+# Shares the collector's group so the two never push at the same time
+concurrency:
+  group: collect-news
+  cancel-in-progress: false
+
+jobs:
+  add:
+    # Only issues from the "Report a missing item" form, opened by people with access to the repo
+    if: >-
+      startsWith(github.event.issue.title, '[Missing item]') &&
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add item to missed.json
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_CREATED: ${{ github.event.issue.created_at }}
+        run: python collector/add_missed.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/missed.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Add reported item #${{ github.event.issue.number }}"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create missed-item --color FBCA04 --description "Item reported as missing from a monitor" 2>/dev/null || true
+          gh issue edit ${{ github.event.issue.number }} --add-label missed-item
+          gh issue comment ${{ github.event.issue.number }} --body-file reply.md
+          gh issue close ${{ github.event.issue.number }} || true
+
+      - name: Explain the problem
+        if: failure() && steps.add.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body-file reply.md || \
+            gh issue comment ${{ github.event.issue.number }} --body "Sorry, this report couldn't be added. Check the link and title, then edit the issue to try again."
