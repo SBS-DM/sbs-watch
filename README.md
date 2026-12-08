@@ -9,13 +9,15 @@ In-house brand monitoring and AI-visibility tracking, built with Claude Code.
 | Path | What it is |
 |---|---|
 | `docs/` | The team site, published with GitHub Pages |
+| `docs/index.html` | Briefing (home): brand × channel mentions and share of voice, signals this week, latest about SBS. Computed live from the data files |
+| `docs/assets/app.css`, `docs/assets/app.js` | Shared look and navigation for every page: the black sidebar, live item counts and collector health, the Ctrl+K "Jump to" palette, and `?brand=` deep links (for example `youtube.html?brand=Temenos`) |
 | `docs/feasibility.html` | Feasibility map: which social-listening features we can build ourselves, which are worth it, and which aren't possible |
 | `docs/news.html` | Google News Monitor dashboard: share of voice, daily trend, top publishers and headlines |
 | `docs/youtube.html` | YouTube Monitor dashboard: videos and views per brand, share of voice, weekly trend, top channels and videos |
 | `docs/reddit.html` | Reddit Monitor: threads per brand, share of voice, top subreddits, regions and thread list |
 | `docs/data/news.json` | Collected headlines (headline, publisher, date, link only), updated daily |
 | `docs/data/youtube.json` | Collected videos (title, channel, date, link, view/like/comment counts), updated daily |
-| `docs/assets/` | Downloads, including the PDF version of the feasibility map |
+| `docs/assets/` | Shared styles and scripts, plus downloads such as the PDF version of the feasibility map |
 | `collector/` | The Google News, YouTube and Reddit collector scripts, and `brands.json`, which sets the brands, search queries and relevance rules |
 | `.github/workflows/collect-news.yml` | The "Collect data" workflow: runs all collectors every day at 05:17 UTC and commits the new data |
 

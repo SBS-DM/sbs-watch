@@ -9,7 +9,7 @@
         "\"74Software\""
       ],
       "match": "\\bSBS\\b|Sopra Banking|74Software",
-      "exclude": "SBS Bank\\b|Southland|Eswatini|commercial banking licence"
+      "exclude": "SBS Bank\\b|Southland|Eswatini|commercial banking licence|SBS Law\\b|SBS News|Saneamento|Bleached Sulfate|SBS Zipper|SBS Nexus|Peru SBS|SBS de Per|Superintendencia"
     },
     {
       "name": "Temenos",
