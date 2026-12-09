@@ -19,6 +19,7 @@
   .vids .views b { display: block; font-size: 16px; font-weight: 500; }
   .vids .views span { font-size: 12px; color: var(--muted); }
   .setup ol { margin: 8px 0 0; padding-left: 20px; }
+  .chart-title { margin: 22px 0 4px; font-size: 15px; font-weight: 600; }
   @media (max-width: 760px) {
     .vids li { grid-template-columns: 112px 1fr; }
     .vids img { width: 112px; }
@@ -64,9 +65,19 @@
     <section class="card">
       <h2>Share of voice</h2>
       <p class="sub" id="sov-sub">Share of videos in the period that name each brand.</p>
-      <div class="filters" style="padding:0 0 10px"><span class="seg" id="metric"><button data-v="videos" aria-pressed="true">By videos</button><button data-v="views">By views</button></span></div>
+      <div class="filters" style="padding:0 0 10px"><span class="seg" id="metric"><button data-v="videos" aria-pressed="true">By videos</button><button data-v="views">By views</button><button data-v="likes">By likes</button></span></div>
       <div class="sov" id="sov"></div>
       <div class="legend" id="sov-legend"></div>
+    </section>
+
+    <section class="card">
+      <h2>Interactions</h2>
+      <p class="sub">Views, likes and comments on the videos in this selection, as counted by YouTube today. Likes per 1,000 views shows how engaging the videos are, whatever their reach.</p>
+      <div class="table-wrap"><table id="interactions"></table></div>
+      <h3 class="chart-title">Likes over time</h3>
+      <p class="sub" id="likes-sub"></p>
+      <div class="chart" id="likes-trend"></div>
+      <div class="legend" id="likes-legend"></div>
     </section>
 
     <section class="card">
@@ -102,7 +113,7 @@
     </section>
   </div>
 
-  <p class="note">Source: YouTube Data API. "Brand channels" are every upload from each brand's official channel; "third-party" videos come from YouTube search and count only if the title or description names the brand alongside banking words. View, like and comment counts are refreshed on every daily run. Rules are in <a href="https://github.com/SBS-DM/sbs-watch/blob/main/collector/brands.json">collector/brands.json</a>.</p>
+  <p class="note">Source: YouTube Data API. "Brand channels" are every upload from each brand's official channel; "third-party" videos come from YouTube search and count only if the title or description names the brand alongside banking words. View, like and comment counts are refreshed on every daily run, and each video keeps a daily history of them for 90 days. Rules are in <a href="https://github.com/SBS-DM/sbs-watch/blob/main/collector/brands.json">collector/brands.json</a>.</p>
 </main>
 </div>
 </div>
@@ -134,15 +145,21 @@ function sums(videos, field) {
 }
 
 function renderTiles(vids) {
-  const n = sums(vids), views = sums(vids, "views"), own = sums(vids.filter(v => v.official));
+  const n = sums(vids), views = sums(vids, "views"), likes = sums(vids, "likes"), own = sums(vids.filter(v => v.official));
   const total = Object.values(n).reduce((s, x) => s + x, 0) || 1;
   $("tiles").innerHTML = DATA.brands.map(b =>
-    `<div class="tile"><div class="who">${dot(b)}${esc(b)}</div><div class="big">${n[b]}</div><div class="meta">${n[b] ? `videos · ${Math.round(n[b] / total * 100)}% share<br>${own[b]} own · ${n[b] - own[b]} third-party<br>${fmtNum(views[b])} views` : "No videos found for these filters"}</div></div>`).join("");
+    `<div class="tile"><div class="who">${dot(b)}${esc(b)}</div><div class="big">${n[b]}</div><div class="meta">${n[b] ? `videos · ${Math.round(n[b] / total * 100)}% share<br>${own[b]} own · ${n[b] - own[b]} third-party<br>${fmtNum(views[b])} views · ${fmtNum(likes[b])} likes` : "No videos found for these filters"}</div></div>`).join("");
 }
 
+const SOV_TEXT = {
+  videos: "Share of videos in the period that name each brand.",
+  views: "Share of total views of videos in the period that name each brand.",
+  likes: "Share of total likes on videos in the period that name each brand.",
+};
+
 function renderSov(vids) {
-  const counts = sums(vids, state.metric === "views" ? "views" : null);
-  $("sov-sub").textContent = state.metric === "views" ? "Share of total views of videos in the period that name each brand." : "Share of videos in the period that name each brand.";
+  const counts = sums(vids, state.metric === "videos" ? null : state.metric);
+  $("sov-sub").textContent = SOV_TEXT[state.metric];
   const total = Object.values(counts).reduce((s, n) => s + n, 0);
   if (!total) { $("sov").innerHTML = `<div style="background:var(--soft);color:var(--muted);width:100%">No videos in this period</div>`; $("sov-legend").innerHTML = ""; return; }
   $("sov").innerHTML = DATA.brands.filter(b => counts[b]).map(b => {
@@ -196,6 +213,81 @@ function renderTrend(vids) {
   };
   const hide = () => { tip.style.display = "none"; cross.style.display = "none"; dots.innerHTML = ""; };
   const hit = $("hit");
+  hit.addEventListener("pointermove", show); hit.addEventListener("pointerdown", show); hit.addEventListener("pointerleave", hide);
+}
+
+// Likes on a video on a given day, from its daily history (the last point on or before that day)
+function likesOn(v, day) {
+  const points = (v.history || []).filter(p => p[0] <= day);
+  return points.length ? points[points.length - 1][2] : null;
+}
+
+function renderInteractions(vids) {
+  const today = new Date().toISOString().slice(0, 10);
+  const weekAgo = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  const rows = DATA.brands.map(b => {
+    const mine = vids.filter(v => v.brands.includes(b));
+    const views = mine.reduce((s, v) => s + v.views, 0), likes = mine.reduce((s, v) => s + v.likes, 0);
+    const comments = mine.reduce((s, v) => s + v.comments, 0);
+    // New likes this week: only videos with a history point at least 7 days old can be measured
+    const measurable = mine.filter(v => likesOn(v, weekAgo) !== null);
+    const gained = measurable.length ? measurable.reduce((s, v) => s + v.likes - likesOn(v, weekAgo), 0) : null;
+    return { b, n: mine.length, views, likes, comments, rate: views ? likes / views * 1000 : null, gained };
+  });
+  $("interactions").innerHTML = `<tr><th>Brand</th><th class="n">Videos</th><th class="n">Views</th><th class="n">Likes</th><th class="n">Comments</th><th class="n">Likes per 1,000 views</th><th class="n">New likes, last 7 days</th></tr>` +
+    rows.map(r => `<tr><td><span class="tag">${dot(r.b)}${esc(r.b)}</span></td><td class="n">${r.n}</td><td class="n">${fmtNum(r.views)}</td><td class="n">${fmtNum(r.likes)}</td><td class="n">${fmtNum(r.comments)}</td>` +
+      `<td class="n">${r.rate === null ? "–" : r.rate.toFixed(1)}</td><td class="n">${r.gained === null ? "–" : (r.gained > 0 ? "+" : "") + fmtNum(r.gained)}</td></tr>`).join("");
+
+  // Total likes per brand on each day we have history for
+  const days = [...new Set(vids.flatMap(v => (v.history || []).map(p => p[0])))].sort();
+  const first = days[0];
+  if (days.length < 2) {
+    $("likes-sub").textContent = first
+      ? `Tracking started on ${fmtDay(first)}. The chart appears once there are two days of history, and "New likes, last 7 days" once a week has passed.`
+      : "No interaction history yet for this selection.";
+    $("likes-trend").innerHTML = ""; $("likes-legend").innerHTML = "";
+    return;
+  }
+  $("likes-sub").textContent = `Total likes on the selected videos each day, since tracking started on ${fmtDay(first)}. Videos join the line when they're first collected. Hover for the counts.`;
+  const series = Object.fromEntries(DATA.brands.map(b => [b, days.map(d =>
+    vids.filter(v => v.brands.includes(b)).reduce((s, v) => s + (likesOn(v, d) || 0), 0))]));
+  drawLines("likes-trend", "likes-legend", days, series, "Total likes per brand over time", d => fmtDay(d));
+}
+
+// Small reusable line chart with a hover tooltip
+function drawLines(chartId, legendId, labels, series, ariaLabel, fmtLabel) {
+  const W = 1000, H = 220, L = 44, R = 12, T = 10, B = 26;
+  const max = Math.max(4, ...Object.values(series).flat());
+  const step = Math.ceil(max / 4), top = step * 4;
+  const last = labels.length - 1;
+  const x = i => L + (last === 0 ? (W - L - R) / 2 : i * (W - L - R) / last);
+  const y = v => T + (H - T - B) * (1 - v / top);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ariaLabel}">`;
+  for (let v = 0; v <= top; v += step) svg += `<line class="${v ? "gridline" : "baseline"}" x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}"/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end">${fmtNum(v)}</text>`;
+  const every = Math.ceil(labels.length / 8);
+  labels.forEach((k, i) => { if ((i % every === 0 && last - i >= every / 2) || i === last) svg += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${fmtLabel(k)}</text>`; });
+  DATA.brands.forEach(b => {
+    svg += `<polyline class="series" style="stroke:${color(b)}" points="${series[b].map((v, i) => `${x(i)},${y(v)}`).join(" ")}"/>`;
+  });
+  svg += `<line class="cross" x1="0" x2="0" y1="${T}" y2="${H - B}" style="display:none"/><g class="hover-dots"></g><rect class="hit" x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/></svg><div class="tip"></div>`;
+  const box = $(chartId);
+  box.innerHTML = svg;
+  $(legendId).innerHTML = DATA.brands.map(b => `<span>${dot(b)}${esc(b)}</span>`).join("");
+  const svgEl = box.querySelector("svg"), tip = box.querySelector(".tip"), cross = box.querySelector(".cross"), dots = box.querySelector(".hover-dots");
+  const show = evt => {
+    const rect = svgEl.getBoundingClientRect();
+    const px = (evt.clientX - rect.left) * W / rect.width;
+    const i = Math.max(0, Math.min(last, Math.round((px - L) / ((W - L - R) / Math.max(1, last)))));
+    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.style.display = "";
+    dots.innerHTML = DATA.brands.map(b => `<circle cx="${x(i)}" cy="${y(series[b][i])}" r="5" fill="${color(b)}" stroke="var(--card)" stroke-width="2"/>`).join("");
+    tip.innerHTML = `<b>${fmtLabel(labels[i])}</b>` + DATA.brands.map(b => `<div class="row"><span>${dot(b)}${esc(b)}</span><span>${fmtNum(series[b][i])}</span></div>`).join("");
+    tip.style.display = "block";
+    const left = x(i) / W * rect.width;
+    tip.style.left = Math.min(rect.width - tip.offsetWidth, Math.max(0, left + (left > rect.width / 2 ? -tip.offsetWidth - 12 : 12))) + "px";
+    tip.style.top = "8px";
+  };
+  const hide = () => { tip.style.display = "none"; cross.style.display = "none"; dots.innerHTML = ""; };
+  const hit = box.querySelector(".hit");
   hit.addEventListener("pointermove", show); hit.addEventListener("pointerdown", show); hit.addEventListener("pointerleave", hide);
 }
 
@@ -258,7 +350,7 @@ function render() {
   const vids = inPeriod();
   renderNotice(vids);
   renderReportCard("video");
-  renderTiles(vids); renderSov(vids); renderTrend(vids); renderTables(vids); renderList(vids);
+  renderTiles(vids); renderSov(vids); renderInteractions(vids); renderTrend(vids); renderTables(vids); renderList(vids);
 }
 
 function bindSeg(id, key, parse, after) {

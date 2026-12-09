@@ -27,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "collector" / "brands.json"
 OUTPUT = ROOT / "docs" / "data" / "youtube.json"
 API = "https://www.googleapis.com/youtube/v3/"
+HISTORY_DAYS = 90  # daily interaction points kept per video
 
 
 def api_key():
@@ -154,6 +155,10 @@ def main():
         if not brands or lang not in languages:
             dropped += 1
             continue
+        counts = [int(stats.get("viewCount", 0)), int(stats.get("likeCount", 0)), int(stats.get("commentCount", 0))]
+        # One [date, views, likes, comments] point per day, so the page can show interactions over time
+        history = [p for p in stored.get(video_id, {}).get("history", []) if p[0] != now[:10]]
+        history = (history + [[now[:10], *counts]])[-HISTORY_DAYS:]
         videos[video_id] = {
             "id": video_id,
             "title": snippet.get("title", ""),
@@ -161,9 +166,10 @@ def main():
             "channel_id": snippet.get("channelId", ""),
             "published": snippet.get("publishedAt", ""),
             "lang": lang,
-            "views": int(stats.get("viewCount", 0)),
-            "likes": int(stats.get("likeCount", 0)),
-            "comments": int(stats.get("commentCount", 0)),
+            "views": counts[0],
+            "likes": counts[1],
+            "comments": counts[2],
+            "history": history,
             "thumbnail": snippet.get("thumbnails", {}).get("medium", {}).get("url", ""),
             "url": f"https://www.youtube.com/watch?v={video_id}",
             "brands": brands,

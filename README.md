@@ -35,7 +35,7 @@ The collector searches Google News (English and French) for each brand, keeps he
 
 ### YouTube
 
-`collector/collect_youtube.py` searches YouTube (English and French) for each brand through the YouTube Data API, keeps videos whose title or description names the brand, and refreshes view, like and comment counts for every stored video on each run. Settings are in the `youtube` section of `brands.json`.
+`collector/collect_youtube.py` searches YouTube (English and French) for each brand through the YouTube Data API, keeps videos whose title or description names the brand, and refreshes view, like and comment counts for every stored video on each run, and keeps a daily history of them per video (90 days) for the interactions chart. Settings are in the `youtube` section of `brands.json`.
 
 - **API key:** a free YouTube Data API v3 key, stored as the Actions secret `YOUTUBE_API_KEY`. To run locally, put `YOUTUBE_API_KEY=...` in a `.env` file at the repo root (git-ignored). Without a key the collector skips quietly.
 - **Quota:** each search costs 100 of the 10,000 free daily units. The current settings use about 1,400 a day.
