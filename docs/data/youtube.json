@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:44:31Z",
+ "updated": "2026-12-09T18:59:15Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -14,13 +14,13 @@
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-12-07T10:50:00Z",
    "lang": "en",
-   "views": 35,
+   "views": 36,
    "likes": 0,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     35,
+     36,
      0,
      0
     ]
@@ -32,7 +32,7 @@
    ],
    "official": true,
    "first_seen": "2026-12-07T17:02:30Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "Z8M482MYa7o",
@@ -59,7 +59,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-05T14:24:13Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "9F8Q2A0SNfg",
@@ -86,7 +86,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-05T14:24:13Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "_ns-M5g720k",
@@ -113,7 +113,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-05T14:24:13Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "uEn4om6eIOQ",
@@ -140,7 +140,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-05T14:24:13Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "Vid9a067bIM",
@@ -167,7 +167,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-05T14:24:13Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "SfN1OGNoxmk",
@@ -176,13 +176,13 @@
    "channel_id": "UCL7iVSxdZKXxKLxxMYjFK-g",
    "published": "2026-12-03T11:00:57Z",
    "lang": "en",
-   "views": 691,
+   "views": 692,
    "likes": 3,
    "comments": 2,
    "history": [
     [
      "2026-12-09",
-     691,
+     692,
      3,
      2
     ]
@@ -194,7 +194,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-04T05:58:33Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "Wy15-Mp5vkA",
@@ -221,7 +221,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-04T05:58:33Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "antYLDccTJA",
@@ -230,13 +230,13 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-12-02T15:08:53Z",
    "lang": "fr",
-   "views": 394,
+   "views": 395,
    "likes": 2,
    "comments": 1,
    "history": [
     [
      "2026-12-09",
-     394,
+     395,
      2,
      1
     ]
@@ -248,7 +248,7 @@
    ],
    "official": true,
    "first_seen": "2026-12-03T05:03:39Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "YUYTbzV7Z1c",
@@ -257,13 +257,13 @@
    "channel_id": "UC0ULGaJFZDTrMDMB8D_ZrUA",
    "published": "2026-12-02T10:06:56Z",
    "lang": "en",
-   "views": 377,
+   "views": 393,
    "likes": 0,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     377,
+     393,
      0,
      0
     ]
@@ -275,7 +275,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-03T05:03:39Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "kZgY0uRUvZ0",
@@ -284,13 +284,13 @@
    "channel_id": "UCvpzklSFAc-xGPoW5KL_wGw",
    "published": "2026-12-02T03:31:43Z",
    "lang": "en",
-   "views": 80,
+   "views": 81,
    "likes": 2,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     80,
+     81,
      2,
      0
     ]
@@ -302,7 +302,7 @@
    ],
    "official": false,
    "first_seen": "2026-12-03T05:03:39Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "yDvzZ_U0mfw",
@@ -311,13 +311,13 @@
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-12-01T04:27:02Z",
    "lang": "en",
-   "views": 49,
+   "views": 51,
    "likes": 1,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     49,
+     51,
      1,
      0
     ]
@@ -329,7 +329,7 @@
    ],
    "official": true,
    "first_seen": "2026-12-01T23:55:16Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "W0PJsb2heKw",
@@ -356,7 +356,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-29T14:17:35Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "0A8GP_CdQ9k",
@@ -383,7 +383,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-28T14:13:58Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "srzWBnaLUzk",
@@ -410,7 +410,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-28T14:13:58Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "3StsGzn9Wmc",
@@ -419,13 +419,13 @@
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-11-27T07:28:59Z",
    "lang": "en",
-   "views": 68,
+   "views": 72,
    "likes": 0,
    "comments": 1,
    "history": [
     [
      "2026-12-09",
-     68,
+     72,
      0,
      1
     ]
@@ -437,7 +437,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "4gutR15JnIk",
@@ -446,13 +446,13 @@
    "channel_id": "UCXMHbdfIgA6bzw_fsPN39bg",
    "published": "2026-11-27T06:52:44Z",
    "lang": "en",
-   "views": 58,
+   "views": 64,
    "likes": 1,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     58,
+     64,
      1,
      0
     ]
@@ -464,7 +464,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "VC_18rI-i54",
@@ -491,7 +491,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "gB5ADOrONnw",
@@ -518,7 +518,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "eT7qlTHDJUE",
@@ -527,13 +527,13 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-25T15:00:34Z",
    "lang": "en",
-   "views": 235,
+   "views": 237,
    "likes": 4,
    "comments": 1,
    "history": [
     [
      "2026-12-09",
-     235,
+     237,
      4,
      1
     ]
@@ -545,7 +545,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "0-u1eBbugfQ",
@@ -554,13 +554,13 @@
    "channel_id": "UCcTSyPt5w0m36Ut0hThLv0A",
    "published": "2026-11-25T12:23:46Z",
    "lang": "en",
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     41,
+     42,
      0,
      0
     ]
@@ -572,7 +572,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "pTRfcpof8lA",
@@ -599,7 +599,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-25T15:38:12Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "3oxMaK9AdS8",
@@ -626,7 +626,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-24T15:54:42Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "PTtvUqIco64",
@@ -653,7 +653,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-24T15:54:42Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "HUJzzjkwOAM",
@@ -680,7 +680,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-21T13:29:24Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "ZBt2eFAwBfA",
@@ -707,7 +707,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "k9RQmNfdCsY",
@@ -734,7 +734,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-27T15:07:40Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "YYfanZJyslk",
@@ -761,7 +761,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "pAeEhrh2UGs",
@@ -788,7 +788,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "EPNQzoCkGpQ",
@@ -815,7 +815,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-19T14:28:07Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "gIGHlz56hEI",
@@ -824,13 +824,13 @@
    "channel_id": "UC35oEu0aq_Fsia5ap1XCU1Q",
    "published": "2026-11-18T15:00:10Z",
    "lang": "en",
-   "views": 212,
+   "views": 216,
    "likes": 3,
    "comments": 2,
    "history": [
     [
      "2026-12-09",
-     212,
+     216,
      3,
      2
     ]
@@ -842,7 +842,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-20T13:00:45Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "ZXog_FnIuMA",
@@ -869,7 +869,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-17T14:26:46Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "qav9y979kJI",
@@ -896,7 +896,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-16T13:41:20Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "odVgAY9Qygc",
@@ -923,7 +923,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-16T13:41:20Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "vrhCpmleJLk",
@@ -932,13 +932,13 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-11-04T09:27:02Z",
    "lang": "en",
-   "views": 59,
+   "views": 60,
    "likes": 2,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     59,
+     60,
      2,
      0
     ]
@@ -950,7 +950,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "uJuUpBNOtOE",
@@ -977,7 +977,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "9NG4iEJvCZY",
@@ -1004,7 +1004,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "0ConH-8EF5k",
@@ -1031,7 +1031,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "p7uvTF0ie0A",
@@ -1058,7 +1058,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "yv8hBOwnc2w",
@@ -1085,7 +1085,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "bSyfVVugP8A",
@@ -1112,7 +1112,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "SG8hgCStb5E",
@@ -1139,7 +1139,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "T9dme-lLRak",
@@ -1166,7 +1166,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "VdckIIeDRwI",
@@ -1193,7 +1193,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "2v6op5GFq14",
@@ -1220,7 +1220,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "nNyXqQ0qH0s",
@@ -1229,13 +1229,13 @@
    "channel_id": "UCMhywLc-BENrJbuhCO-xWOw",
    "published": "2026-10-22T07:14:35Z",
    "lang": "en",
-   "views": 41,
+   "views": 43,
    "likes": 0,
    "comments": 0,
    "history": [
     [
      "2026-12-09",
-     41,
+     43,
      0,
      0
     ]
@@ -1247,7 +1247,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "NKFi_7v46As",
@@ -1274,7 +1274,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "Qzr8xjaOIRg",
@@ -1301,7 +1301,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "UK5_bjLlgj8",
@@ -1328,7 +1328,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "ymr9b56S-v4",
@@ -1337,13 +1337,13 @@
    "channel_id": "UCDEYs4tjxnWJWTCWYbmwZdw",
    "published": "2026-10-17T12:48:13Z",
    "lang": "en",
-   "views": 23,
+   "views": 24,
    "likes": 1,
    "comments": 1,
    "history": [
     [
      "2026-12-09",
-     23,
+     24,
      1,
      1
     ]
@@ -1355,7 +1355,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "YOeuH1nvBK0",
@@ -1382,7 +1382,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "L66LZLVBoXs",
@@ -1409,7 +1409,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "9t2-s0PgREo",
@@ -1436,7 +1436,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "utVOFcrbVjY",
@@ -1463,7 +1463,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "eo5XvxhqcAc",
@@ -1490,7 +1490,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "sDAoUaap7qs",
@@ -1517,7 +1517,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "-mDJz514Xh4",
@@ -1544,7 +1544,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "_OLISNmQZOA",
@@ -1571,7 +1571,7 @@
    ],
    "official": true,
    "first_seen": "2026-11-06T15:19:09Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "MJEwPOYnxLE",
@@ -1598,7 +1598,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "juIaGtNC4rc",
@@ -1625,7 +1625,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "POS5q_NQ_uI",
@@ -1652,7 +1652,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   },
   {
    "id": "4leWUH19ZyM",
@@ -1679,7 +1679,7 @@
    ],
    "official": false,
    "first_seen": "2026-11-06T15:17:25Z",
-   "stats_updated": "2026-12-09T13:44:31Z"
+   "stats_updated": "2026-12-09T18:59:15Z"
   }
  ]
 }
