@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:45:15Z",
+ "updated": "2026-12-13T19:57:29Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -7,6 +7,44 @@
   "Finastra"
  ],
  "articles": [
+  {
+   "id": "CBMinwFBVV95cUxPX3l6ZkR2MjVFd0VwaGxUTXRCVnl3aG11UHlvRERKeV8xT2FIdF9LZmk5ZzdBUExPS0FSWWNtTl8zcU9FcDZyWExycFZFcms4ejhNTXdIUGNoVmFhX0JNRDFoeUpRcHg4Q253Ujc4Uk1zbDVCVjRaTnJFTldWTUlrb1B5RkVVSDMzSjZDTVB1Z1lEWG1Rd25SZjZUY1RpS1k",
+   "title": "Peru’s SBS intervenes at El Dorado credit cooperative and suspends operations",
+   "source": "www.razonysaber.com",
+   "published": "2026-12-12T22:12:02Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX3l6ZkR2MjVFd0VwaGxUTXRCVnl3aG11UHlvRERKeV8xT2FIdF9LZmk5ZzdBUExPS0FSWWNtTl8zcU9FcDZyWExycFZFcms4ejhNTXdIUGNoVmFhX0JNRDFoeUpRcHg4Q253Ujc4Uk1zbDVCVjRaTnJFTldWTUlrb1B5RkVVSDMzSjZDTVB1Z1lEWG1Rd25SZjZUY1RpS1k?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-13T19:57:28Z",
+   "countries": [
+    "Latin America & Caribbean"
+   ],
+   "regions": [
+    "Americas"
+   ]
+  },
+  {
+   "id": "CBMi2gFBVV95cUxOM2dLeVRSMGI3OEc4aWQ2NzE5WWt0aHZLaEUxUEtPeHVWS1BjZFIyWWZOU1BCYjQxTFlEb2dwY1I0N2djb1dhZ3VfZjVZSnpIX3BmTjhuY2Z2YXJodENuVTNQSGsxZHBWWDE0bkZmREZmaUlSMjhVU0tXUjlSSjZyd3hWQzJFU1pVWkZUUjd0cFZIdWlOVFZ3MjE5al9PUHFVR1R4cTZwTF9TWHZ1cEZ0bEd1UzlyRUdxTFpaaEFjWTdWUXpITUZ5RGN1dEk0NU44TW9SVXZGZ1pxQQ",
+   "title": "Le groupe de services informatiques français Sopra Steria rachète les prestations bancaires marocaines de 74Software",
+   "source": "برلمان.كوم",
+   "published": "2026-12-12T21:18:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOM2dLeVRSMGI3OEc4aWQ2NzE5WWt0aHZLaEUxUEtPeHVWS1BjZFIyWWZOU1BCYjQxTFlEb2dwY1I0N2djb1dhZ3VfZjVZSnpIX3BmTjhuY2Z2YXJodENuVTNQSGsxZHBWWDE0bkZmREZmaUlSMjhVU0tXUjlSSjZyd3hWQzJFU1pVWkZUUjd0cFZIdWlOVFZ3MjE5al9PUHFVR1R4cTZwTF9TWHZ1cEZ0bEd1UzlyRUdxTFpaaEFjWTdWUXpITUZ5RGN1dEk0NU44TW9SVXZGZ1pxQQ?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-13T19:57:28Z",
+   "countries": [
+    "France",
+    "Morocco"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East & Africa"
+   ]
+  },
   {
    "id": "CBMiswFBVV95cUxONEJBbEU4V0QyX3B6SndOdVBHWk1rcFlLaEVQQXdaVl9VelRPM3phcWhVTEp2UlVHRXJZalllWlV6NFBjZURHcGNxbzhSY2tLVXNIM2xUU3ZhTDlQb25YMjBZN1ZQZjZDN2dRdm10VmdfTnZwaUtIQWlfMENXX0tYT1dKVGxCYUQ3U3BZRGJJeVFIRnBscTFQb2hiUVZLcFZoTFRacEhYS0Npek5ybl9DdWJOMA",
    "title": "ReconArt Launches Direct Temenos Integration to Automate Core Banking Reconciliation",
@@ -60,6 +98,20 @@
     "Temenos"
    ],
    "first_seen": "2026-12-11T21:59:07Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMiqAFBVV95cUxNVnhaTTdDTDBqZFhualdwMXR5NkNGTk16Vkx6UDZNcHMtVUFzYkkxUkhlZjUzVXhnUTZEM1ZDNHZSVVpOdjVSbUNvWmJTM19uTm9Ub1NMX3hZTE5tMjlFRVJzZlhQZHlnZXFTQzIxNU82WmJZa0tNSldQLVBhY2hSZjB0VEFoaDN1VF9UU2o2MHJPVXdfUVY1WVI1T2hBQl91TXpRN0VzTDc",
+   "title": "Temenos Named Best Core Banking System at Banking Tech Awards 2026",
+   "source": "Temenos",
+   "published": "2026-12-11T09:02:43Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnhaTTdDTDBqZFhualdwMXR5NkNGTk16Vkx6UDZNcHMtVUFzYkkxUkhlZjUzVXhnUTZEM1ZDNHZSVVpOdjVSbUNvWmJTM19uTm9Ub1NMX3hZTE5tMjlFRVJzZlhQZHlnZXFTQzIxNU82WmJZa0tNSldQLVBhY2hSZjB0VEFoaDN1VF9UU2o2MHJPVXdfUVY1WVI1T2hBQl91TXpRN0VzTDc?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-12-13T19:57:28Z",
    "countries": [],
    "regions": []
   },
@@ -194,6 +246,20 @@
     "Temenos"
    ],
    "first_seen": "2026-12-12T20:45:15Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMilAJBVV95cUxNTGkzRWk5eU5RaHhLVG1EUEhoWHBwUndlOGVQM2ZpdXNGcHRDRTQtUFdMRTlXbUU2OFR1dXAxNG9wcnhtMTVVdTV1dTNlMUMtOUhhcUFlY3ZfSFhndUdlZ0xaVHNsaEItVGNyd2Q3cDBMaWNvcjRzQTBxVGRiRVpmQ1BZMzk4a1A4SWZadlh2eEF0cEpqUkdfSmpzUUpvTHU0T0VMTVlzQUFwU0xqNlZBWHp3VTQzY3lzSzlESnptd0JrZ2FKRTd2V0RoRzlaZVM3Vjdsd2JMMUFxZ195TDRrZ09MMHY0V2NvNmVIWW15eUx6SVFxV0kta0RpM3dBbldyZk5EMGs4cWYtTjc3UGluT1NCRDM",
+   "title": "ReconArt launches native Temenos integration, giving 950+ banks a straight path from core banking to automated reconciliation",
+   "source": "Toronto Star",
+   "published": "2026-12-10T15:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNTGkzRWk5eU5RaHhLVG1EUEhoWHBwUndlOGVQM2ZpdXNGcHRDRTQtUFdMRTlXbUU2OFR1dXAxNG9wcnhtMTVVdTV1dTNlMUMtOUhhcUFlY3ZfSFhndUdlZ0xaVHNsaEItVGNyd2Q3cDBMaWNvcjRzQTBxVGRiRVpmQ1BZMzk4a1A4SWZadlh2eEF0cEpqUkdfSmpzUUpvTHU0T0VMTVlzQUFwU0xqNlZBWHp3VTQzY3lzSzlESnptd0JrZ2FKRTd2V0RoRzlaZVM3Vjdsd2JMMUFxZ195TDRrZ09MMHY0V2NvNmVIWW15eUx6SVFxV0kta0RpM3dBbldyZk5EMGs4cWYtTjc3UGluT1NCRDM?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-12-13T19:57:28Z",
    "countries": [],
    "regions": []
   },
@@ -1320,7 +1386,7 @@
    "id": "CBMi7gFBVV95cUxNcGZPdDlHMTdDajdrQkY1ZF84M1d1RXo3MFJrVVAydUpKMVRXdHlxelJVcWpEbzVOMW5qd0IwRUFlME9hSFo3SURWTGlSWlN6MUlUUmJqWTZsMlVmaHpkRm1rZk1uMHhyQ2JZYmRqamNsY2JwNWhqcGFLeHpTdFBDdWx2SG9lNWxWakNTd1pFSEo0VmxmTlUzVkM1YnhWXzczYjJQUll4RFMtajN3UVliYmVLQ09oc0dKQ3F5ai1PRlRVcUUyc2toZDZCMm8wYmJqVDFDSk9rZ0pXbG5YRGU4STVYMEpuU0dZdTVmYzNB",
    "title": "74Software prévoit une réorganisation de SBS qui pourrait toucher 350 postes et économiser 30 M€ par an",
    "source": "Idéal Investisseur",
-   "published": "2026-11-26T08:06:00Z",
+   "published": "2026-11-26T08:00:00Z",
    "lang": "fr",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcGZPdDlHMTdDajdrQkY1ZF84M1d1RXo3MFJrVVAydUpKMVRXdHlxelJVcWpEbzVOMW5qd0IwRUFlME9hSFo3SURWTGlSWlN6MUlUUmJqWTZsMlVmaHpkRm1rZk1uMHhyQ2JZYmRqamNsY2JwNWhqcGFLeHpTdFBDdWx2SG9lNWxWakNTd1pFSEo0VmxmTlUzVkM1YnhWXzczYjJQUll4RFMtajN3UVliYmVLQ09oc0dKQ3F5ai1PRlRVcUUyc2toZDZCMm8wYmJqVDFDSk9rZ0pXbG5YRGU4STVYMEpuU0dZdTVmYzNB?oc=5",
    "brands": [
@@ -1754,7 +1820,7 @@
   {
    "id": "CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx",
    "title": "Orange, Soitec, 74Software, Riber, Touax, mais aussi Hugo Boss, Ericsson et Sartorius AG ailleurs en Europe : toutes les recommandations des analystes",
-   "source": "Les Echos",
+   "source": "Investir Les Echos",
    "published": "2026-11-19T08:00:00Z",
    "lang": "fr",
    "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPenVHYVBIWmJNOXNwUVA1YnRqV1lodU5ScXkwNXpVbXNPMm5FU0l3dE5GYjNvcnhWcV9jWU5Ja1NPVURvSjhWNHVfNlZtcEZqblRSU1FiNElqejdVeUVwdnBHVWRpVHV6QXAtbEhrZGd1UWRTczlTb0tBTEVIRVNQYnozQk9QSVZuNUxsX2IwaUlNQTV0MlJvRXpMR0Z6QWs3azFoYmR2R21ST0M4bmFqVUtERkhqNXJrWjc3YjZ6NkFzNXJxcmtuQi0zVTdYNWlhNU9CcDluRVhLOXJUUjROZ1NOV1U1dE84ckdCYTI1ZUJJU01lcGwtTEtyelBxbEJJOTl1RWh0dV9QTnpTZ1hXWGZCbVdOa1BVSXo0WndFUDNSdG9ua1Q4REJjS0VBTEZXdEx0Um5CYjNFdGlx?oc=5",
@@ -2323,7 +2389,7 @@
    "id": "CBMikwFBVV95cUxQLS1icFpweHdtTmlfVnJCRm1tUHZTMFRxWWJwTnFnb1BPNEJ0QWNQeC1SZXFDMXdlSWM0MGFCQzFFR0RncndrbHBGdzFVbXBCVWRWeF9oeWVSYzZ4cFBXT0g5aEgzSlRfc3JGc2Q3T3VFRVhIbmItXzFzeUpxQjktUlpRODlXVk51RkF6a2tjUTRNdVk",
    "title": "Beacon Bank Modernizes Payments Platform With Finastra Payments To Go",
    "source": "Pulse 2.0",
-   "published": "2026-11-16T14:27:53Z",
+   "published": "2026-11-16T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLS1icFpweHdtTmlfVnJCRm1tUHZTMFRxWWJwTnFnb1BPNEJ0QWNQeC1SZXFDMXdlSWM0MGFCQzFFR0RncndrbHBGdzFVbXBCVWRWeF9oeWVSYzZ4cFBXT0g5aEgzSlRfc3JGc2Q3T3VFRVhIbmItXzFzeUpxQjktUlpRODlXVk51RkF6a2tjUTRNdVk?oc=5",
    "brands": [
