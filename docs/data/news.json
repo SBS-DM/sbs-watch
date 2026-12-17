@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:59:20Z",
+ "updated": "2026-12-17T11:41:57Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -8,10 +8,84 @@
  ],
  "articles": [
   {
+   "id": "CBMijAFBVV95cUxOWkRvc2hPcG14T3F1YUF1bEgwajRheFlreldsUi1qZC1KWXo2MDdlUXU0QWp1NW5zZzVXNmtzQVVvYkhpSkE3dGNwaWdzVmpUWXNPc0NSUGNhTU43WHNaaklvd1FwTU84a1RrT1M4emJ3RjVDcHpxc3I3TnNRdEctNzQxeDZ3elh0bjB2Mw",
+   "title": "Umnia Bank partners Backbase and Atos to modernise its digital banking platform",
+   "source": "FinTech Futures",
+   "published": "2026-12-17T09:42:03Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWkRvc2hPcG14T3F1YUF1bEgwajRheFlreldsUi1qZC1KWXo2MDdlUXU0QWp1NW5zZzVXNmtzQVVvYkhpSkE3dGNwaWdzVmpUWXNPc0NSUGNhTU43WHNaaklvd1FwTU84a1RrT1M4emJ3RjVDcHpxc3I3TnNRdEctNzQxeDZ3elh0bjB2Mw?oc=5",
+   "brands": [
+    "Backbase"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMisAFBVV95cUxOME5LUmV6Q2FUdmhiX1FncUNydUI0VzZCbzBCTTFjbXl1c2k1dW5TRVRfSHN4QTl3MC10N1VGSlFqMi05TkNKdlJqOEwxeDlIYlhIYWZVS2pReFY4Tl84QVVYU3JOR0xweEVyQmQxOWZSUzduZWlCN0VZNk5fbko2NGxiNmZOZkx1VGR5U3dPTy1uWlVQcmRIZFk0am5RSDNUa0ZZQTh6T0REZ1pGbHNxSQ",
+   "title": "SBS wins IBS Intelligence Award for enterprise AI platform used by banks",
+   "source": "IBS Intelligence",
+   "published": "2026-12-17T09:29:16Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOME5LUmV6Q2FUdmhiX1FncUNydUI0VzZCbzBCTTFjbXl1c2k1dW5TRVRfSHN4QTl3MC10N1VGSlFqMi05TkNKdlJqOEwxeDlIYlhIYWZVS2pReFY4Tl84QVVYU3JOR0xweEVyQmQxOWZSUzduZWlCN0VZNk5fbko2NGxiNmZOZkx1VGR5U3dPTy1uWlVQcmRIZFk0am5RSDNUa0ZZQTh6T0REZ1pGbHNxSQ?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMiswFBVV95cUxNd2tENzFUN1c0bnNNOExrTUpId212QmFfZHc0eXUzU1BpVDE4ZEZFOVVKX1BRNDczbHQ0aHNiRDBCLVVfX1kyeTdNWk9qQVU0d3YySTU2dDVLV2kzT0d0LU95OW5aRFJRalo2aHBHVk9jb2M4NEpNWXFPeC1WX0pRZjhJWjhBSV9WNzBib2trdW1pc0xYN0NjMGl1dnlMRVoyb0JiR21QUzgtTGpWY0dYeTc4TQ",
+   "title": "SBS Wins Best-in-Class Enterprise AI Platform Award for Sovereign Banking AI",
+   "source": "FF News",
+   "published": "2026-12-17T08:31:27Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd2tENzFUN1c0bnNNOExrTUpId212QmFfZHc0eXUzU1BpVDE4ZEZFOVVKX1BRNDczbHQ0aHNiRDBCLVVfX1kyeTdNWk9qQVU0d3YySTU2dDVLV2kzT0d0LU95OW5aRFJRalo2aHBHVk9jb2M4NEpNWXFPeC1WX0pRZjhJWjhBSV9WNzBib2trdW1pc0xYN0NjMGl1dnlMRVoyb0JiR21QUzgtTGpWY0dYeTc4TQ?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMinAFBVV95cUxQcXE1MDVSMzkxRDRwVDR3M2gtUDdqNEJHUlRrc1o3RkdIWS1TYktBZFA0T2hfbW9mV2RxNFF1TG5Makp4bkNDcFY2Zk1YeGxQaGxYUEZyVFV1MVFzTVFlc0Q1WC1hX2pRR3RteXBTLW0yQVJsNjh1cDVwVDJmWDJZQ1RxbnAyYWZDWTZjd08wU1ZVZXdRRUhrZ3lQZzg",
+   "title": "74Software plans transfer of Moroccan services activities to Sopra Steria",
+   "source": "Yabiladi.com",
+   "published": "2026-12-16T15:55:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXE1MDVSMzkxRDRwVDR3M2gtUDdqNEJHUlRrc1o3RkdIWS1TYktBZFA0T2hfbW9mV2RxNFF1TG5Makp4bkNDcFY2Zk1YeGxQaGxYUEZyVFV1MVFzTVFlc0Q1WC1hX2pRR3RteXBTLW0yQVJsNjh1cDVwVDJmWDJZQ1RxbnAyYWZDWTZjd08wU1ZVZXdRRUhrZ3lQZzg?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [
+    "Morocco"
+   ],
+   "regions": [
+    "Middle East & Africa"
+   ]
+  },
+  {
+   "id": "CBMifEFVX3lxTE5oTGRyWDhqVFM2bWNfSnVwZ3FtYnplUlRESUYyZWZTQ1YyMGt0TEhkUTVnZHdjazhrU2hkWkZ6cU42U3RvMkdQbEVFNFRLcHRHQ1VtZmw0akt3aTBtWU4zM0llOFBmZlVXS0VMUFpwZktyLXhjdzVBaWh4ZFg",
+   "title": "Umnia Bank taps Atos and Backbase to overhaul digital platform",
+   "source": "Retail Banker International",
+   "published": "2026-12-16T15:34:29Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oTGRyWDhqVFM2bWNfSnVwZ3FtYnplUlRESUYyZWZTQ1YyMGt0TEhkUTVnZHdjazhrU2hkWkZ6cU42U3RvMkdQbEVFNFRLcHRHQ1VtZmw0akt3aTBtWU4zM0llOFBmZlVXS0VMUFpwZktyLXhjdzVBaWh4ZFg?oc=5",
+   "brands": [
+    "Backbase"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [],
+   "regions": []
+  },
+  {
    "id": "CBMi0wFBVV95cUxNMDFrVzQ0OVpMX1hPc2dYLXhQSk5XNmFQaXRORGZ3YkNYVjNIWDlVM1V2RG5oSDQ3Y3ROSnRIWld5dDM5RjdDRld2QnExM3VXSlBydnhvcXlrcUtWWkVnR0pUWVc2MlhsdlV5Qnc4c1R2ZnVQR1E3SmwxRFZVQkxPd3ZURDRJYndXRng4cUctVDRCN3d4NW1HOVZOY2d0YWRKSHBUQVlyYVpUQUJsdUdTM0NHTFJSV2pkN3ZXS0piRDduSDRZenJjcWdFcW12VTktRmxV",
    "title": "Umnia Bank partners with Atos and Backbase to accelerate digital transformation in Morocco",
    "source": "Africa Business Communities",
-   "published": "2026-12-16T15:13:21Z",
+   "published": "2026-12-16T15:23:04Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMDFrVzQ0OVpMX1hPc2dYLXhQSk5XNmFQaXRORGZ3YkNYVjNIWDlVM1V2RG5oSDQ3Y3ROSnRIWld5dDM5RjdDRld2QnExM3VXSlBydnhvcXlrcUtWWkVnR0pUWVc2MlhsdlV5Qnc4c1R2ZnVQR1E3SmwxRFZVQkxPd3ZURDRJYndXRng4cUctVDRCN3d4NW1HOVZOY2d0YWRKSHBUQVlyYVpUQUJsdUdTM0NHTFJSV2pkN3ZXS0piRDduSDRZenJjcWdFcW12VTktRmxV?oc=5",
    "brands": [
@@ -26,6 +100,20 @@
    ]
   },
   {
+   "id": "CBMic0FVX3lxTFBWdzJBQWk3R2Y2bGJBVzhfNWJwSmh2OEVOdjRBQXQ1WGVjMHhsWXJOUW1EUjhBR1hvUDJVbFhUQzAzc3ltOFpEYWVWcWU0c0RvZlh1bV96cU50ZHd5STJpb0hmTGVIQkZCcjVOZTBIbEFlSkE",
+   "title": "Analyse technique en direct de l’action Temenos AG (TEMN/CHF)",
+   "source": "Traders Union",
+   "published": "2026-12-16T14:08:46Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWdzJBQWk3R2Y2bGJBVzhfNWJwSmh2OEVOdjRBQXQ1WGVjMHhsWXJOUW1EUjhBR1hvUDJVbFhUQzAzc3ltOFpEYWVWcWU0c0RvZlh1bV96cU50ZHd5STJpb0hmTGVIQkZCcjVOZTBIbEFlSkE?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [],
+   "regions": []
+  },
+  {
    "id": "CBMigAFBVV95cUxNT2JHVTY5bkp1RWZIOUNpWUUyVjlBQ1RWSWJyVzFQNUxYMlp4QVhaZmljQmV4Q0lpLXBmZmlHOVYyUmhmMlRoTUYzVmtLYzlIbDNlbFU2WERUbnNWR3ZJbm5vd3ZOT0V0bXB6azQ0MThXYjVDV3dIY29oeFZGM0FWUg",
    "title": "Umnia Bank taps Atos and Backbase to overhaul digital platform",
    "source": "Yahoo Finance",
@@ -38,6 +126,24 @@
    "first_seen": "2026-12-16T15:59:20Z",
    "countries": [],
    "regions": []
+  },
+  {
+   "id": "CBMif0FVX3lxTE80UlhHRmxBOUNkSjVSU1h2Mk1pcklNeGhJcFdkWVc4VFZHOUVDUXZUMDNveEJSbFRGSGVTX2libGhyNlgyRGVqb3NrVlVkeTVBTmt2NFJoa0FEc1BZa1JJWFE3OEQ1d3FCc1RsNnRQdXF2M2I3eVI1NGtTRmQ5Ulk",
+   "title": "74Software : transfert à Sopra Steria de certaines activités de services professionnels de SBS au Maroc",
+   "source": "EcoActu",
+   "published": "2026-12-16T11:33:06Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UlhHRmxBOUNkSjVSU1h2Mk1pcklNeGhJcFdkWVc4VFZHOUVDUXZUMDNveEJSbFRGSGVTX2libGhyNlgyRGVqb3NrVlVkeTVBTmt2NFJoa0FEc1BZa1JJWFE3OEQ1d3FCc1RsNnRQdXF2M2I3eVI1NGtTRmQ5Ulk?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [
+    "Morocco"
+   ],
+   "regions": [
+    "Middle East & Africa"
+   ]
   },
   {
    "id": "CBMipAFBVV95cUxNTVhRMEc0YVpRZWdVdGFpWEJ0aE9Ib1cta2lwa1NELUxwMHB2THBpekFBMnhHZmVRVXJUSVJCYXJaS1YzS1ZQekNCZzU0MlFrNUhMNXhMMGVkbVVKVV9KNHdkazhhcG9TYVBGb0dBcTFMRU81MFJfSGlnZ2NuNndvV25Hb05LbUItQzhFT2lYSW50TWdiOXhFT2FyREZJREdrQ2hpbg",
@@ -236,6 +342,24 @@
     "SBS"
    ],
    "first_seen": "2026-12-16T01:13:56Z",
+   "countries": [
+    "Morocco"
+   ],
+   "regions": [
+    "Middle East & Africa"
+   ]
+  },
+  {
+   "id": "CBMirAJBVV95cUxORU4yOWNJR0RJZEQxR18tZm1ob1BBQ0FqVTlONWRLMnJsbWRab1FZZXFkNzZ1ZEJJZGEzeUc1a2RualNZYUpuV3VMZURHSW5iNEgycTZxbWExWGozSnp5OG03VDN1R0V5OElrV3ZCazVpMGJpNTNPNHFaVm5jZmY5R2xlaGpfMjgtUVVNdXd1eXl0cnkwVlQwdTRnSFNjTlN6emRHQ1BBcUU3Tzg0OER0UER3NWtKN1lwbG5nX1c3UmczVGZXSHBRSWdhUzFsNkdXUlBpTVVJM3dUU3d2NUVtSGJuMVNpLVZDUHpNZTRDOXg5NmZhVmJ1aE5RSWNTT1dPUnJ2Y2pVcmxaZHEzbjd2WVhtaE9XWm5wUkRBR2xWcDUzeVV0WDk3Ml93d1M",
+   "title": "74Software projette de transférer des activités de services au Maroc à Sopra Steria",
+   "source": "Bourse Direct",
+   "published": "2026-12-15T17:14:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxORU4yOWNJR0RJZEQxR18tZm1ob1BBQ0FqVTlONWRLMnJsbWRab1FZZXFkNzZ1ZEJJZGEzeUc1a2RualNZYUpuV3VMZURHSW5iNEgycTZxbWExWGozSnp5OG03VDN1R0V5OElrV3ZCazVpMGJpNTNPNHFaVm5jZmY5R2xlaGpfMjgtUVVNdXd1eXl0cnkwVlQwdTRnSFNjTlN6emRHQ1BBcUU3Tzg0OER0UER3NWtKN1lwbG5nX1c3UmczVGZXSHBRSWdhUzFsNkdXUlBpTVVJM3dUU3d2NUVtSGJuMVNpLVZDUHpNZTRDOXg5NmZhVmJ1aE5RSWNTT1dPUnJ2Y2pVcmxaZHEzbjd2WVhtaE9XWm5wUkRBR2xWcDUzeVV0WDk3Ml93d1M?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
    "countries": [
     "Morocco"
    ],
@@ -526,6 +650,24 @@
    "regions": []
   },
   {
+   "id": "CBMimAFBVV95cUxNNDBpd2lscy1wVjJyUV9DSWEtOU5yZ0JjazNwYzRCOV9NYXhtWnBsdndIeU11RDlTLWdiakhkMkc5YU4wNHdOMF9CZkRTTmI2bjJjV0RTdGlGQXRzUEtsV2JlWWdubFBodTNCOEM5RTNYVXRidlhFRHBVNnBXMGVfN1phQndXYnA5TU5wT0FBMklWcmRoa0hFQQ",
+   "title": "74Software prévoit de transférer ses activités de services au Maroc à Sopra Steria",
+   "source": "Yabiladi.com",
+   "published": "2026-12-15T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNDBpd2lscy1wVjJyUV9DSWEtOU5yZ0JjazNwYzRCOV9NYXhtWnBsdndIeU11RDlTLWdiakhkMkc5YU4wNHdOMF9CZkRTTmI2bjJjV0RTdGlGQXRzUEtsV2JlWWdubFBodTNCOEM5RTNYVXRidlhFRHBVNnBXMGVfN1phQndXYnA5TU5wT0FBMklWcmRoa0hFQQ?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
+   "countries": [
+    "Morocco"
+   ],
+   "regions": [
+    "Middle East & Africa"
+   ]
+  },
+  {
    "id": "CBMikwFBVV95cUxNZG11NU5rTk93N1p0U3hKNndFb080azVaSUlWLURyam5ZT0F5TDIwUzFvWUdlMUVjYThYcDVLaHVhLTNNNFlsNXJKOUt0RXRMaVhGbVFodE5fMVVVUFl1SkFpUGw0elZUc3FNUDdWXzRkdzBxQy1Qdkh4YWJKLTk1ckRqdkRQOFdSUVM0S1cyZzJqMjg",
    "title": "SBS says Bank of America investors can join a s...",
    "source": "Pluang",
@@ -578,6 +720,20 @@
     "Temenos"
    ],
    "first_seen": "2026-12-16T01:13:56Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMirAFBVV95cUxQbHF2TmxLQ2lnS2g1ZWxILXNqUDJ5MXJkMGVEcWZLMnN6Smczc19kUmt1TGY5MklSbEJXZ0ZLNHpkSE44djdCVW5zV2FUanNlSXNiR1htLUpNblpJZ2lsV2tveXZnN2NVUGdLTWZTeHhKa2dMNlhndDNUdW9URkJ6NXgxSV9sbTNzLS1EbWZSSjdwRHJGM25MZ2NQaFJOSW04REZWby1pT3NwNGxU",
+   "title": "Could Finastra Partnership Alter The Investment Case For nCino (NCNO)?",
+   "source": "Yahoo Finance",
+   "published": "2026-12-14T23:15:37Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHF2TmxLQ2lnS2g1ZWxILXNqUDJ5MXJkMGVEcWZLMnN6Smczc19kUmt1TGY5MklSbEJXZ0ZLNHpkSE44djdCVW5zV2FUanNlSXNiR1htLUpNblpJZ2lsV2tveXZnN2NVUGdLTWZTeHhKa2dMNlhndDNUdW9URkJ6NXgxSV9sbTNzLS1EbWZSSjdwRHJGM25MZ2NQaFJOSW04REZWby1pT3NwNGxU?oc=5",
+   "brands": [
+    "Finastra"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
    "countries": [],
    "regions": []
   },
@@ -666,6 +822,20 @@
     "Temenos"
    ],
    "first_seen": "2026-12-16T01:13:56Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMiaEFVX3lxTE5ibGV1ZU5hb0JLSG15Mkl0eXJlRDVKV1FQU2hWSEhPUnRRRDFiTWo0QWZpbVVsRFJvdUROUVJfUTJmWUVJUmpSQ0hpWmtBRmMtTVJYWWtBdzd5MFFFTGgwZVpsejVrVFp0",
+   "title": "Prévision du prix de l’action Temenos AG (TEMN/CHF) pour 2027 et 2030–2040",
+   "source": "Traders Union",
+   "published": "2026-12-14T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ibGV1ZU5hb0JLSG15Mkl0eXJlRDVKV1FQU2hWSEhPUnRRRDFiTWo0QWZpbVVsRFJvdUROUVJfUTJmWUVJUmpSQ0hpWmtBRmMtTVJYWWtBdzd5MFFFTGgwZVpsejVrVFp0?oc=5",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-12-17T11:41:57Z",
    "countries": [],
    "regions": []
   },
@@ -1771,20 +1941,6 @@
    "regions": []
   },
   {
-   "id": "CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw",
-   "title": "SBS lance son IA bancaire dans un environnement protégé",
-   "source": "Brief IA",
-   "published": "2026-11-29T12:05:06Z",
-   "lang": "fr",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw?oc=5",
-   "brands": [
-    "SBS"
-   ],
-   "first_seen": "2026-11-29T14:17:30Z",
-   "countries": [],
-   "regions": []
-  },
-  {
    "id": "CBMijgFBVV95cUxOY1lMTlhUYktsV0FfRVpmN3hDSnp3Qlh4VUtycEpORHZnN0V6WElzdy1DRFJlNVlMSUlkWGxzNjcxcVBick9GdmhRTG4zN1V6aHg5WjlON29RWXdYNENUSUd6MlpJTFR0dDI5dWhrNXpCeGdCLU55SE1UdTRaQWJONlJ6UklHTUwyb3NheTVB",
    "title": "SBS Launches Its Banking AI in a Secure Environment",
    "source": "Brief IA",
@@ -1809,6 +1965,20 @@
     "SBS"
    ],
    "first_seen": "2026-12-03T05:03:33Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw",
+   "title": "SBS lance son IA bancaire dans un environnement protégé",
+   "source": "Brief IA",
+   "published": "2026-11-29T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcEtpSHpwQmZNa2Z5SVVUa29BMHN2LXkyNEIyQnJZMEF4a3V5anIxNGVYWlhsUVp3QjBvUERVa2lMaG9mX0FzMTdFVzlNVHB5NU5JVUx1QVBlZjdYMzh2ajBjT3hrMXJZTTJQcjlvRGVPNUlKZ0RrYVNSUGtjQWQ1VERrUTNhcmVGSEVBZW1adw?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-11-29T14:17:30Z",
    "countries": [],
    "regions": []
   },
@@ -1847,20 +2017,6 @@
    "published": "2026-11-27T14:23:57Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd00xQlNlTmtCcWpiT0pITlJhUWNpV2ZsM3U4TlAtU29YbkFJUk1SZ0tzUU9SVE1hYVk0TDhtUXFzZEdiaXZub2c2WDREMmpINzIwcDBZZWpLZ0xWYzBXa2dYQUJEcmZPUlpFV1FRSU5ucTBjckZEM2ZMMGJYb3NUcFB0d3BacG40SHlYeFdNV1JEY2NaZWJqTU44NVFPZ3BqMWUxWTVOd2dKaGtuNUpoUWlkYVR2Zm4zRFFfMVAyeTJTYkxBbU4wRTZWRGxHV3VyMmFzUjN3cG5DQzlkTW5SZ3R1N2toNDdQVUtyaTlxZ1o?oc=5",
-   "brands": [
-    "Finastra"
-   ],
-   "first_seen": "2026-11-27T15:07:35Z",
-   "countries": [],
-   "regions": []
-  },
-  {
-   "id": "CBMipAFBVV95cUxQYmJqR25qWHJtZGRCaTZwaDNIY3VmSEFKc0tncGpzSjlCX0NDZWEtQmdBMnhlWmRMbWkwQ280bHVaT080aklUYUd6UW5uTGtDRXdwNHFYcEdIRXNLcVN5NGRwSFZ4QXBiQkFOZkt1SlIyd3R0eUlzeklWOTBjbGRDQW9uSzVheExoSHYtLVFfSnBpREpBZWhfczlNMlhxdGlBMEZHVA",
-   "title": "BBVA CIB to implement Finastra core banking",
-   "source": "The Paypers",
-   "published": "2026-11-27T12:47:52Z",
-   "lang": "en",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmJqR25qWHJtZGRCaTZwaDNIY3VmSEFKc0tncGpzSjlCX0NDZWEtQmdBMnhlWmRMbWkwQ280bHVaT080aklUYUd6UW5uTGtDRXdwNHFYcEdIRXNLcVN5NGRwSFZ4QXBiQkFOZkt1SlIyd3R0eUlzeklWOTBjbGRDQW9uSzVheExoSHYtLVFfSnBpREpBZWhfczlNMlhxdGlBMEZHVA?oc=5",
    "brands": [
     "Finastra"
    ],
@@ -1987,6 +2143,20 @@
    "regions": [
     "Middle East & Africa"
    ]
+  },
+  {
+   "id": "CBMipAFBVV95cUxQYmJqR25qWHJtZGRCaTZwaDNIY3VmSEFKc0tncGpzSjlCX0NDZWEtQmdBMnhlWmRMbWkwQ280bHVaT080aklUYUd6UW5uTGtDRXdwNHFYcEdIRXNLcVN5NGRwSFZ4QXBiQkFOZkt1SlIyd3R0eUlzeklWOTBjbGRDQW9uSzVheExoSHYtLVFfSnBpREpBZWhfczlNMlhxdGlBMEZHVA",
+   "title": "BBVA CIB to implement Finastra core banking",
+   "source": "The Paypers",
+   "published": "2026-11-27T08:00:00Z",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYmJqR25qWHJtZGRCaTZwaDNIY3VmSEFKc0tncGpzSjlCX0NDZWEtQmdBMnhlWmRMbWkwQ280bHVaT080aklUYUd6UW5uTGtDRXdwNHFYcEdIRXNLcVN5NGRwSFZ4QXBiQkFOZkt1SlIyd3R0eUlzeklWOTBjbGRDQW9uSzVheExoSHYtLVFfSnBpREpBZWhfczlNMlhxdGlBMEZHVA?oc=5",
+   "brands": [
+    "Finastra"
+   ],
+   "first_seen": "2026-11-27T15:07:35Z",
+   "countries": [],
+   "regions": []
   },
   {
    "id": "CBMitAFBVV95cUxPUVVFRFgxRlNJLUJRcVQwYmhQdkFNNlZqNG5QSmlFdE5oUmxFNEZjSHE0bWx2MEVBc09IMElNWDVXb1Z3OE93STlISlFwOHJHMFJIZ19fVE9qdy1FTWRVeG1pdkZhbXpqTUpXdmVGTU00aURyM1c1WnN0di0yeTc0akZ1ZElzRTBCd3U1Qlc3NW5lLTREbmZRXzRfLTlqTjV1Sm1FRmRJWlRkeWc4R2FjWFJBVDA",
@@ -2119,6 +2289,20 @@
    "regions": []
   },
   {
+   "id": "CBMiuwJBVV95cUxNMi1jWjZaNHFxY055MUpsbDJWeGxKaFowaElOWUFnbFh5Wm1tWWZqWjBVNjg1UkNTSHE2SmFocndrWTF0blRtQUszM0tYSm1pcndHRnN2YU5ZWmRKSVZFeWlvbzN5dUVjR3dlWGc3X2dLV3Z5TEdMSUJMeERVZGlhQ1hnWlNCQktHdm4yeVNKazFpSFlRRHg2d0FfYmdmOWVRZHFtZGtrNkczdXJyWVlKa0RuYnZ1ODhGcHBNRV9BQ3Z6X1FFeWpxTUxodnY4ajNhRDJINXpvd1pxZkZ3eTQyTEZXam1OUE9CZG9TLU1LcGJLMGMwdEV6V0lwcTgxekt3ZG5lM0dJaVFHbW5JajBlTzNJaE0yZmp2YklXbThvZDRjOWgyVktRRzJwQzJKcVZDWEtMOEVMdGFwY00",
+   "title": "74Software envisage une réorganisation de SBS touchant environ 350 postes dans le monde",
+   "source": "Bourse Direct",
+   "published": "2026-11-26T08:00:00Z",
+   "lang": "fr",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNMi1jWjZaNHFxY055MUpsbDJWeGxKaFowaElOWUFnbFh5Wm1tWWZqWjBVNjg1UkNTSHE2SmFocndrWTF0blRtQUszM0tYSm1pcndHRnN2YU5ZWmRKSVZFeWlvbzN5dUVjR3dlWGc3X2dLV3Z5TEdMSUJMeERVZGlhQ1hnWlNCQktHdm4yeVNKazFpSFlRRHg2d0FfYmdmOWVRZHFtZGtrNkczdXJyWVlKa0RuYnZ1ODhGcHBNRV9BQ3Z6X1FFeWpxTUxodnY4ajNhRDJINXpvd1pxZkZ3eTQyTEZXam1OUE9CZG9TLU1LcGJLMGMwdEV6V0lwcTgxekt3ZG5lM0dJaVFHbW5JajBlTzNJaE0yZmp2YklXbThvZDRjOWgyVktRRzJwQzJKcVZDWEtMOEVMdGFwY00?oc=5",
+   "brands": [
+    "SBS"
+   ],
+   "first_seen": "2026-12-14T22:42:50Z",
+   "countries": [],
+   "regions": []
+  },
+  {
    "id": "CBMi4AFBVV95cUxQcWwzWnRGSkNEbTRmbGptRVV3b25XakY0SXZsTHhaU0dXUXBlc0FVUllyLTl4Q1BrZG9GLWI2VHUyczN1UU51bndROVVqVFNNRzEwWHRQNjl0UGxlaHRsZ25IZmI4d3JaUXIyaUE3TmRjX0pWVzR3SFdyLWJtTHh1cW9wdnV3dTBzOE1YVkJ4b25VSzZaYnNxSlZDT3FXaDAwdEEtdU9JTkVYU2JKYnVHSlpneVBXb3pELVp4dnZ2SHNMYmc5R1NJeW9xRE1ncEgyc1k1ZVl4VnRpaWcwVjJZbg",
    "title": "74Software envisage une réorganisation de SBS touchant environ 350 postes dans le monde",
    "source": "Zonebourse Suisse",
@@ -2157,20 +2341,6 @@
     "SBS"
    ],
    "first_seen": "2026-11-29T14:17:30Z",
-   "countries": [],
-   "regions": []
-  },
-  {
-   "id": "CBMiuwJBVV95cUxNMi1jWjZaNHFxY055MUpsbDJWeGxKaFowaElOWUFnbFh5Wm1tWWZqWjBVNjg1UkNTSHE2SmFocndrWTF0blRtQUszM0tYSm1pcndHRnN2YU5ZWmRKSVZFeWlvbzN5dUVjR3dlWGc3X2dLV3Z5TEdMSUJMeERVZGlhQ1hnWlNCQktHdm4yeVNKazFpSFlRRHg2d0FfYmdmOWVRZHFtZGtrNkczdXJyWVlKa0RuYnZ1ODhGcHBNRV9BQ3Z6X1FFeWpxTUxodnY4ajNhRDJINXpvd1pxZkZ3eTQyTEZXam1OUE9CZG9TLU1LcGJLMGMwdEV6V0lwcTgxekt3ZG5lM0dJaVFHbW5JajBlTzNJaE0yZmp2YklXbThvZDRjOWgyVktRRzJwQzJKcVZDWEtMOEVMdGFwY00",
-   "title": "74Software envisage une réorganisation de SBS touchant environ 350 postes dans le monde",
-   "source": "Bourse Direct",
-   "published": "2026-11-26T07:54:00Z",
-   "lang": "fr",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNMi1jWjZaNHFxY055MUpsbDJWeGxKaFowaElOWUFnbFh5Wm1tWWZqWjBVNjg1UkNTSHE2SmFocndrWTF0blRtQUszM0tYSm1pcndHRnN2YU5ZWmRKSVZFeWlvbzN5dUVjR3dlWGc3X2dLV3Z5TEdMSUJMeERVZGlhQ1hnWlNCQktHdm4yeVNKazFpSFlRRHg2d0FfYmdmOWVRZHFtZGtrNkczdXJyWVlKa0RuYnZ1ODhGcHBNRV9BQ3Z6X1FFeWpxTUxodnY4ajNhRDJINXpvd1pxZkZ3eTQyTEZXam1OUE9CZG9TLU1LcGJLMGMwdEV6V0lwcTgxekt3ZG5lM0dJaVFHbW5JajBlTzNJaE0yZmp2YklXbThvZDRjOWgyVktRRzJwQzJKcVZDWEtMOEVMdGFwY00?oc=5",
-   "brands": [
-    "SBS"
-   ],
-   "first_seen": "2026-12-14T22:42:50Z",
    "countries": [],
    "regions": []
   },
@@ -2761,7 +2931,7 @@
    "id": "CBMinwFBVV95cUxNdWN5YTl1NWNSR3NzUGMtSVo0VUhCZGtPZWdXQ1dNeWE1TmRjZE9ySFdtcjM5cll0VnVRNlpxSjJqOGFyNmR3aHJFUzUyMl81cHM4SW5hZURDM2ZJWE5hVlZ4OTYtVGw3Tm54U3BVSHpSSUJwVVgwVlRqODFxaGMzcTVFZGNrVVc0eWowUV90elBmN3Z6dHlVNmd4Smt3ODg",
    "title": "Charity Bank selects Temenos SaaS to modernise core banking",
    "source": "IBS Intelligence",
-   "published": "2026-11-18T08:13:24Z",
+   "published": "2026-11-18T08:00:00Z",
    "lang": "en",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWN5YTl1NWNSR3NzUGMtSVo0VUhCZGtPZWdXQ1dNeWE1TmRjZE9ySFdtcjM5cll0VnVRNlpxSjJqOGFyNmR3aHJFUzUyMl81cHM4SW5hZURDM2ZJWE5hVlZ4OTYtVGw3Tm54U3BVSHpSSUJwVVgwVlRqODFxaGMzcTVFZGNrVVc0eWowUV90elBmN3Z6dHlVNmd4Smt3ODg?oc=5",
    "brands": [
