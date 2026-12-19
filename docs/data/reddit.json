@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:21:25Z",
+ "updated": "2026-12-19T10:48:03Z",
  "brands": [
   "SBS",
   "Temenos",
@@ -7,6 +7,34 @@
   "Finastra"
  ],
  "articles": [
+  {
+   "id": "1yddzn0",
+   "title": "I’m starting to think XRP might not be the future anymore guys",
+   "source": "r/XRPUnite",
+   "published": "2026-12-05T00:00:00Z",
+   "lang": "en",
+   "url": "https://www.reddit.com/r/XRPUnite/comments/1yddzn0/",
+   "brands": [
+    "Finastra"
+   ],
+   "first_seen": "2026-12-19T10:48:03Z",
+   "countries": [],
+   "regions": []
+  },
+  {
+   "id": "1y5zwl5",
+   "title": "Any updates on Questbank? Now would be a great time for an announcement.",
+   "source": "r/Questrade",
+   "published": "2026-11-26T00:00:00Z",
+   "lang": "en",
+   "url": "https://www.reddit.com/r/Questrade/comments/1y5zwl5/",
+   "brands": [
+    "Temenos"
+   ],
+   "first_seen": "2026-12-19T10:48:03Z",
+   "countries": [],
+   "regions": []
+  },
   {
    "id": "1xxy3np",
    "title": "Customers at some of the nation's largest banks are reporting difficulty accessing accounts online",
